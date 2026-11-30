@@ -1,0 +1,326 @@
+{
+  "title": "Falmouth & Woods Hole Health & Wellness Map",
+  "tagline": "Click a place on the board \u2014 or search the list \u2014 to see what\u2019s there.",
+  "categories": [
+    {
+      "id": "fitness",
+      "label": "Fitness / Yoga / Pilates",
+      "color": "#2e9d4f"
+    },
+    {
+      "id": "beauty",
+      "label": "Beauty / Skin / Tanning",
+      "color": "#e0457b"
+    },
+    {
+      "id": "nutrition",
+      "label": "Nutrition / Food",
+      "color": "#f08a24"
+    },
+    {
+      "id": "spa",
+      "label": "Spa / Recovery",
+      "color": "#2f7fd1"
+    },
+    {
+      "id": "heal",
+      "label": "Heal",
+      "color": "#7b4fb2"
+    },
+    {
+      "id": "outdoor",
+      "label": "Outdoor / Getting around",
+      "color": "#1a7a6d"
+    },
+    {
+      "id": "shop",
+      "label": "Shops",
+      "color": "#c4927b"
+    },
+    {
+      "id": "stay",
+      "label": "Stay",
+      "color": "#34495f"
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "color": "#cc2630"
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "color": "#61636c"
+    }
+  ],
+  "towns": [
+    {
+      "id": "Falmouth",
+      "label": "Falmouth"
+    },
+    {
+      "id": "Woods Hole",
+      "label": "Woods Hole"
+    }
+  ],
+  "slots": {
+    "T1": [
+      0.10765,
+      0.00727,
+      0.15412,
+      0.09909
+    ],
+    "T2": [
+      0.26529,
+      0.00727,
+      0.15412,
+      0.09909
+    ],
+    "T3": [
+      0.42294,
+      0.00727,
+      0.15412,
+      0.09909
+    ],
+    "T4": [
+      0.58059,
+      0.00727,
+      0.15412,
+      0.09909
+    ],
+    "T5": [
+      0.73824,
+      0.00727,
+      0.15412,
+      0.09909
+    ],
+    "B1": [
+      0.10765,
+      0.89364,
+      0.15412,
+      0.09909
+    ],
+    "B2": [
+      0.26529,
+      0.89364,
+      0.15412,
+      0.09909
+    ],
+    "B3": [
+      0.42294,
+      0.89364,
+      0.15412,
+      0.09909
+    ],
+    "B4": [
+      0.58059,
+      0.89364,
+      0.15412,
+      0.09909
+    ],
+    "B5": [
+      0.73824,
+      0.89364,
+      0.15412,
+      0.09909
+    ],
+    "L1": [
+      0.00471,
+      0.11182,
+      0.09941,
+      0.15091
+    ],
+    "L2": [
+      0.00471,
+      0.26818,
+      0.09941,
+      0.15091
+    ],
+    "L3": [
+      0.00471,
+      0.42455,
+      0.09941,
+      0.15091
+    ],
+    "L4": [
+      0.00471,
+      0.58091,
+      0.09941,
+      0.15091
+    ],
+    "L5": [
+      0.00471,
+      0.73727,
+      0.09941,
+      0.15091
+    ],
+    "R1": [
+      0.89588,
+      0.11182,
+      0.09941,
+      0.15091
+    ],
+    "R2": [
+      0.89588,
+      0.26818,
+      0.09941,
+      0.15091
+    ],
+    "R3": [
+      0.89588,
+      0.42455,
+      0.09941,
+      0.15091
+    ],
+    "R4": [
+      0.89588,
+      0.58091,
+      0.09941,
+      0.15091
+    ],
+    "R5": [
+      0.89588,
+      0.73727,
+      0.09941,
+      0.15091
+    ]
+  },
+  "boards": [
+    {
+      "id": "falmouth-downtown",
+      "label": "Downtown \u00b7 Main Street",
+      "town": "Falmouth",
+      "image": "maps/falmouth-downtown.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.10765,
+        0.2,
+        0.89588,
+        0.625
+      ],
+      "geo": {
+        "west": -70.63025,
+        "south": 41.53824,
+        "east": -70.59474,
+        "north": 41.57576
+      },
+      "grid": {
+        "cols": 10,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.63025,
+        "south": 41.53824,
+        "east": -70.59474,
+        "north": 41.57576,
+        "cols": 10,
+        "rows": 8
+      }
+    },
+    {
+      "id": "falmouth-town",
+      "label": "Main Street & Woods Hole",
+      "town": "Falmouth",
+      "image": "maps/falmouth-town.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.10765,
+        0.195,
+        0.5,
+        0.875
+      ],
+      "geo": {
+        "west": -70.685,
+        "south": 41.516,
+        "east": -70.588,
+        "north": 41.558
+      },
+      "grid": {
+        "cols": 10,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.685,
+        "south": 41.516,
+        "east": -70.588,
+        "north": 41.558,
+        "cols": 10,
+        "rows": 8
+      }
+    },
+    {
+      "id": "woods-hole",
+      "label": "Water Street",
+      "town": "Woods Hole",
+      "image": "maps/woods-hole.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.305,
+        0.205,
+        0.755,
+        0.785
+      ],
+      "geo": {
+        "west": -70.676,
+        "south": 41.5195,
+        "east": -70.662,
+        "north": 41.5275
+      },
+      "grid": {
+        "cols": 8,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.6735,
+        "south": 41.5212,
+        "east": -70.667,
+        "north": 41.5265,
+        "cols": 8,
+        "rows": 8
+      }
+    },
+    {
+      "id": "woods-hole-zoom",
+      "label": "Eel Pond close-up",
+      "town": "Woods Hole",
+      "image": "maps/woods-hole-zoom.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.10765,
+        0.165,
+        0.538,
+        0.88
+      ],
+      "geo": {
+        "west": -70.6738,
+        "south": 41.5213,
+        "east": -70.6668,
+        "north": 41.5266
+      },
+      "grid": {
+        "cols": 8,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.6735,
+        "south": 41.5212,
+        "east": -70.667,
+        "north": 41.5265,
+        "cols": 8,
+        "rows": 8
+      }
+    }
+  ],
+  "greaterFalmouth": {
+    "west": -70.645,
+    "south": 41.538,
+    "east": -70.53,
+    "north": 41.635,
+    "cols": 12,
+    "rows": 10
+  }
+}
