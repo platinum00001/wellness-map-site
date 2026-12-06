@@ -5,6 +5,7 @@
   const $ = (id) => document.getElementById(id);
   const qs = (sel, el) => (el || document).querySelector(sel);
   const qsa = (sel, el) => [...(el || document).querySelectorAll(sel)];
+  const DEBUG = /(?:\?|&)debug=1(?:&|$)/.test(location.search);
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -18,18 +19,23 @@
     return Array.from({ length: n }, (_, i) => String.fromCharCode(65 + i));
   }
 
-  let CONFIG, BUSINESSES, CAT;
+  let CONFIG, BUSINESSES, CAT, PINS;
   let town = "Falmouth";
   let mode = "board"; // board | street
   let boardId = "falmouth-downtown";
-  let activeCats = new Set(); // empty = all
+  let activeCats = new Set();
   let query = "";
   let sortBy = "name";
   let selectedId = null;
 
-  let map, imageOverlay, pinLayer, gridLayer, adLayer, highlightLayer;
-  let streetTiles;
-  let markers = {}; // id -> marker
+  let map, pinLayer, gridLayer, highlightLayer, streetTiles;
+  let markers = {};
+
+  const Board = {
+    scale: 1, tx: 0, ty: 0, min: 1, max: 6,
+    baseW: 0, baseH: 0, fittedX: 0, fittedY: 0,
+    dragging: false, lastX: 0, lastY: 0, pointers: new Map()
+  };
 
   function board() {
     return CONFIG.boards.find((b) => b.id === boardId);
@@ -41,6 +47,20 @@
     if (t === "Woods Hole") return "woods-hole-zoom";
     return "falmouth-downtown";
   }
+  function pinRec(biz, b) {
+    const rec = PINS && PINS.boards && PINS.boards[b.id] && PINS.boards[b.id].pins
+      ? PINS.boards[b.id].pins[biz.id]
+      : null;
+    return rec || null;
+  }
+  function boardMapRect(b) {
+    const pb = PINS && PINS.boards && PINS.boards[b.id];
+    return (pb && pb.mapRect) || b.mapRect;
+  }
+  function slotRect(b, slot) {
+    if (b.extraSlots && b.extraSlots[slot]) return b.extraSlots[slot];
+    return CONFIG.slots[slot];
+  }
 
   /* ---------- grid math ---------- */
   function codeFromFrac(fx, fy, cols, rows) {
@@ -49,61 +69,41 @@
     const r = Math.min(rows - 1, Math.max(0, Math.floor(fy * rows)));
     return letters(cols)[c] + (r + 1);
   }
-  function fracFromCode(code, cols, rows) {
-    const m = /^([A-Z]+)(\d+)$/i.exec(code);
-    if (!m) return null;
-    const c = m[1].toUpperCase().charCodeAt(0) - 65;
-    const r = parseInt(m[2], 10) - 1;
-    if (c < 0 || c >= cols || r < 0 || r >= rows) return null;
-    return { fx: (c + 0.5) / cols, fy: (r + 0.5) / rows, c, r };
-  }
-  function projectToBoard(lat, lon, b) {
-    if (lat == null || lon == null || !b) return null;
-    const g = b.geo;
-    const fx = (lon - g.west) / (g.east - g.west);
-    const fy = (g.north - lat) / (g.north - g.south);
-    if (fx < -0.02 || fx > 1.02 || fy < -0.02 || fy > 1.02) return null;
-    const r = b.mapRect;
-    return {
-      x: r[0] + fx * (r[2] - r[0]),
-      y: r[1] + fy * (r[3] - r[1]),
-      fx, fy
-    };
-  }
-  function streetGridFor(lat, lon, b) {
-    if (lat == null || lon == null) return null;
-    const g = (b && b.street) || CONFIG.greaterFalmouth;
+  function streetGridFor(lat, lon, g) {
+    if (lat == null || lon == null || !g) return null;
     const fx = (lon - g.west) / (g.east - g.west);
     const fy = (g.north - lat) / (g.north - g.south);
     return codeFromFrac(fx, fy, g.cols, g.rows);
   }
   function boardGridFor(biz, b) {
-    const p = projectToBoard(biz.lat, biz.lon, b);
-    if (!p) return null;
-    return codeFromFrac(p.fx, p.fy, b.grid.cols, b.grid.rows);
+    const rec = pinRec(biz, b);
+    if (!rec || !rec.on || rec.x == null) return null;
+    const r = boardMapRect(b);
+    const fx = (rec.x - r[0]) / (r[2] - r[0]);
+    const fy = (rec.y - r[1]) / (r[3] - r[1]);
+    return codeFromFrac(fx, fy, b.grid.cols, b.grid.rows);
   }
   function displayCode(biz) {
     if (mode === "board") {
       const b = board();
       const c = boardGridFor(biz, b);
       if (c) return { code: c, label: b.label, on: true };
-      if (biz.ads && biz.ads[b.id]) return { code: biz.ads[b.id], label: "Ad tile", on: false, ad: true };
+      const sc = streetGridFor(biz.lat, biz.lon, CONFIG.greaterFalmouth)
+        || streetGridFor(biz.lat, biz.lon, b.street);
+      if (sc) return { code: sc, label: "Off this board · street grid", on: false };
+      if (biz.ads && biz.ads[b.id]) return { code: "—", label: "Off this board · ad", on: false, ad: true };
       return { code: "—", label: "Off this board", on: false };
     }
     const b = board();
-    const c = streetGridFor(biz.lat, biz.lon, b);
+    const c = streetGridFor(biz.lat, biz.lon, b.street)
+      || streetGridFor(biz.lat, biz.lon, CONFIG.greaterFalmouth);
     if (c) return { code: c, label: "Street grid", on: true };
-    const g = streetGridFor(biz.lat, biz.lon, { street: CONFIG.greaterFalmouth });
-    if (g) return { code: g, label: "Wider map", on: true };
     return { code: "—", label: "No map pin", on: false };
   }
 
   /* ---------- filters ---------- */
   function matches(biz) {
-    if (town !== "all" && biz.town !== town) {
-      // Mashpee neighbor only in All
-      return false;
-    }
+    if (town !== "all" && biz.town !== town) return false;
     if (activeCats.size && !activeCats.has(biz.category)) return false;
     if (query) {
       const g = displayCode(biz);
@@ -180,7 +180,7 @@
       const off = g.on ? "" : " off-board";
       const on = biz.id === selectedId ? " on" : "";
       return `<div class="row${off}${on}" role="listitem" tabindex="0" data-id="${esc(biz.id)}">
-        <div class="code">${esc(g.code)}<small>${esc(g.ad ? "ad" : (g.on ? "" : g.label))}</small></div>
+        <div class="code">${esc(g.code)}<small>${esc(g.ad ? "ad" : (g.on ? "" : "off"))}</small></div>
         <div>
           <div class="name">${esc(biz.name)}</div>
           <div class="meta"><span class="cat" style="background:${c.color}">${esc(c.label)}</span> ${esc(biz.address || biz.town)}</div>
@@ -190,16 +190,19 @@
   }
 
   /* ---------- detail panel ---------- */
-
+  function onThisBoard(biz, b) {
+    if (biz.ads && biz.ads[b.id]) return true;
+    const rec = pinRec(biz, b);
+    return !!(rec && rec.on);
+  }
   function ensureViewFor(biz) {
-    const onBoard = (b) => (biz.ads && biz.ads[b.id]) || projectToBoard(biz.lat, biz.lon, b);
-    if (mode === "board" && onBoard(board()) && (town === "all" || biz.town === town || biz.town === "Mashpee")) {
+    if (mode === "board" && onThisBoard(biz, board()) && (town === "all" || biz.town === town || biz.town === "Mashpee")) {
       return false;
     }
     if (mode === "street" && (town === "all" || biz.town === town)) {
       return false;
     }
-    const sameTown = CONFIG.boards.filter((b) => b.town === biz.town && onBoard(b));
+    const sameTown = CONFIG.boards.filter((b) => b.town === biz.town && onThisBoard(biz, b));
     const home = sameTown.find((b) => b.id === "woods-hole-zoom")
       || sameTown.find((b) => b.id === "falmouth-downtown")
       || sameTown[0]
@@ -232,7 +235,6 @@
     renderList();
     styleMarkers();
 
-    // If the place isn't on the current view, jump to a board or street that can show it
     if (!fromMap) {
       const moved = ensureViewFor(biz);
       if (moved) showMap(false);
@@ -258,6 +260,9 @@
     const mapsBtn = biz.lat != null
       ? `<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((biz.address || biz.name) + "")}" target="_blank" rel="noopener">Directions</a>`
       : "";
+    const streetBtn = (mode === "board" && biz.lat != null)
+      ? `<button type="button" class="btn ghost" id="showStreet">Show on street map</button>`
+      : "";
 
     let embed = "";
     if (biz.website) {
@@ -277,23 +282,26 @@
       <span class="grid-badge">${esc(g.code)}</span>
       <span style="font-size:.8rem;color:var(--muted)">${esc(g.label)}</span>
       <dl class="facts">${addr}${phone}${offers}${hours}${specials}</dl>
-      <div class="btn-row">${webBtn}${mapsBtn}</div>
+      <div class="btn-row">${webBtn}${mapsBtn}${streetBtn}</div>
       ${embed}
       ${note}
     `;
     $("sheet").hidden = false;
     $("sheetBackdrop").hidden = false;
+    const sb = $("showStreet");
+    if (sb) sb.addEventListener("click", () => {
+      mode = "street";
+      syncToggles();
+      renderList();
+      showMap(true);
+      openBiz(biz.id, true);
+    });
 
     if (mode === "street" && biz.lat != null && map) {
-      map.setView([biz.lat, biz.lon], Math.max(map.getZoom(), 16), { animate: true });
-    } else if (mode === "board" && map && biz.lat != null) {
-      const p = projectToBoard(biz.lat, biz.lon, board());
-      if (p) {
-        const b = board();
-        map.panTo([p.y * b.height, p.x * b.width], { animate: true });
-      }
+      map.setView([biz.lat, biz.lon], Math.max(map.getZoom() || 14, 16), { animate: true });
     }
     highlightCell(biz);
+    styleBoardPins();
   }
   function closeSheet() {
     selectedId = null;
@@ -301,109 +309,255 @@
     $("sheetBackdrop").hidden = true;
     renderList();
     styleMarkers();
+    styleBoardPins();
     if (highlightLayer) highlightLayer.clearLayers();
+    const hl = $("boardHighlight");
+    if (hl) hl.innerHTML = "";
   }
 
-  /* ---------- map ---------- */
-  function resetLayers() {
+  /* ---------- aspect-locked board ---------- */
+  function boardEls() {
+    return {
+      wrap: $("boardWrap"),
+      viewport: $("boardViewport"),
+      world: $("boardWorld"),
+      img: $("boardImg"),
+      grid: $("boardGrid"),
+      ads: $("boardAds"),
+      pins: $("boardPins"),
+      hl: $("boardHighlight")
+    };
+  }
+  function applyBoardTransform() {
+    const { world, viewport } = boardEls();
+    // Keep the fitted letterbox origin, then pan/zoom around it
+    const x = Board.fittedX + Board.tx;
+    const y = Board.fittedY + Board.ty;
+    world.style.transform = `translate(${x}px, ${y}px) scale(${Board.scale})`;
+  }
+  function fitBoard() {
+    const { viewport, world } = boardEls();
+    const vw = viewport.clientWidth, vh = viewport.clientHeight;
+    const ww = world.offsetWidth, wh = world.offsetHeight;
+    Board.baseW = ww; Board.baseH = wh;
+    Board.fittedX = (vw - ww) / 2;
+    Board.fittedY = (vh - wh) / 2;
+    Board.scale = 1;
+    Board.tx = 0; Board.ty = 0;
+    applyBoardTransform();
+  }
+  function zoomBoard(factor, cx, cy) {
+    const { viewport } = boardEls();
+    const rect = viewport.getBoundingClientRect();
+    const px = (cx == null ? rect.width / 2 : cx - rect.left);
+    const py = (cy == null ? rect.height / 2 : cy - rect.top);
+    const prev = Board.scale;
+    const next = Math.min(Board.max, Math.max(Board.min, prev * factor));
+    if (next === prev) return;
+    // Keep the point under the cursor stationary
+    const originX = Board.fittedX + Board.tx;
+    const originY = Board.fittedY + Board.ty;
+    const k = next / prev;
+    Board.tx = px - Board.fittedX - (px - originX) * k;
+    Board.ty = py - Board.fittedY - (py - originY) * k;
+    Board.scale = next;
+    applyBoardTransform();
+  }
+  function bindBoardGestures() {
+    const { viewport, wrap } = boardEls();
+    if (wrap.dataset.bound) return;
+    wrap.dataset.bound = "1";
+    viewport.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      zoomBoard(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX, e.clientY);
+    }, { passive: false });
+    viewport.addEventListener("pointerdown", (e) => {
+      viewport.setPointerCapture(e.pointerId);
+      Board.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (Board.pointers.size === 1) {
+        Board.dragging = true;
+        Board.lastX = e.clientX; Board.lastY = e.clientY;
+        viewport.classList.add("dragging");
+      }
+    });
+    viewport.addEventListener("pointermove", (e) => {
+      if (!Board.pointers.has(e.pointerId)) return;
+      const prev = Board.pointers.get(e.pointerId);
+      Board.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (Board.pointers.size === 2) {
+        const pts = [...Board.pointers.values()];
+        const dNow = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        if (Board._pinchD && dNow > 0) {
+          const midX = (pts[0].x + pts[1].x) / 2;
+          const midY = (pts[0].y + pts[1].y) / 2;
+          zoomBoard(dNow / Board._pinchD, midX, midY);
+        }
+        Board._pinchD = dNow;
+        return;
+      }
+      if (Board.dragging) {
+        Board.tx += e.clientX - Board.lastX;
+        Board.ty += e.clientY - Board.lastY;
+        Board.lastX = e.clientX; Board.lastY = e.clientY;
+        applyBoardTransform();
+      }
+    });
+    const end = (e) => {
+      Board.pointers.delete(e.pointerId);
+      if (Board.pointers.size < 2) Board._pinchD = 0;
+      if (Board.pointers.size === 0) {
+        Board.dragging = false;
+        viewport.classList.remove("dragging");
+      }
+    };
+    viewport.addEventListener("pointerup", end);
+    viewport.addEventListener("pointercancel", end);
+    $("boardZoomIn").addEventListener("click", () => zoomBoard(1.25));
+    $("boardZoomOut").addEventListener("click", () => zoomBoard(1 / 1.25));
+    $("boardZoomReset").addEventListener("click", fitBoard);
+    window.addEventListener("resize", () => { if (mode === "board") fitBoard(); });
+  }
+  function drawBoardGrid(b) {
+    const svg = $("boardGrid");
+    const r = boardMapRect(b);
+    const cols = b.grid.cols, rows = b.grid.rows;
+    const x0 = r[0] * 1000, y0 = r[1] * 1000;
+    const x1 = r[2] * 1000, y1 = r[3] * 1000;
+    let g = "";
+    for (let i = 0; i <= cols; i++) {
+      const x = x0 + (x1 - x0) * (i / cols);
+      g += `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y1}" />`;
+    }
+    for (let j = 0; j <= rows; j++) {
+      const y = y0 + (y1 - y0) * (j / rows);
+      g += `<line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" />`;
+    }
+    letters(cols).forEach((Ltr, i) => {
+      const x = x0 + (x1 - x0) * ((i + 0.5) / cols);
+      g += `<text x="${x}" y="${y0 + 14}" text-anchor="middle">${Ltr}</text>`;
+      g += `<text x="${x}" y="${y1 - 6}" text-anchor="middle">${Ltr}</text>`;
+    });
+    for (let j = 0; j < rows; j++) {
+      const y = y0 + (y1 - y0) * ((j + 0.5) / rows);
+      g += `<text x="${x0 + 10}" y="${y + 4}" text-anchor="middle">${j + 1}</text>`;
+      g += `<text x="${x1 - 10}" y="${y + 4}" text-anchor="middle">${j + 1}</text>`;
+    }
+    svg.innerHTML = `<g stroke="rgba(28,46,94,.28)" stroke-width="1.2" stroke-dasharray="6 8" fill="none">${g.replace(/<text /g, '<text fill="#1c2e5e" stroke="none" font-size="11" font-weight="800" ')}</g>`;
+  }
+  function drawBoardAds(b) {
+    const box = $("boardAds");
+    box.innerHTML = "";
+    BUSINESSES.forEach((biz) => {
+      const slot = biz.ads && biz.ads[b.id];
+      const s = slot && slotRect(b, slot);
+      if (!s) return;
+      const [l, t, w, h] = s;
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "board-ad" + (biz.id === selectedId ? " on" : "");
+      el.style.setProperty("--l", l);
+      el.style.setProperty("--t", t);
+      el.style.setProperty("--w", w);
+      el.style.setProperty("--h", h);
+      el.style.setProperty("--c", catOf(biz.category).color);
+      el.title = biz.name;
+      el.setAttribute("aria-label", biz.name + " ad");
+      el.addEventListener("click", (e) => { e.stopPropagation(); openBiz(biz.id, true); });
+      box.appendChild(el);
+    });
+  }
+  function drawBoardPins(b) {
+    const box = $("boardPins");
+    box.innerHTML = "";
+    visibleList().forEach((biz) => {
+      const rec = pinRec(biz, b);
+      if (!rec || !rec.on || rec.x == null) return;
+      const c = catOf(biz.category);
+      const g = displayCode(biz);
+      const drawn = true; // centered on the projected/snapped point so teardrops cannot overlap ads
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "board-pin drawn" + (biz.id === selectedId ? " on" : "") + (DEBUG ? " debug" : "");
+      el.style.setProperty("--x", rec.x);
+      el.style.setProperty("--y", rec.y);
+      el.style.setProperty("--c", c.color);
+      el.dataset.id = biz.id;
+      el.title = biz.name;
+      el.setAttribute("aria-label", biz.name);
+      el.innerHTML = `<div class="wpin${biz.id === selectedId ? " on" : ""}" style="background:${drawn ? "transparent" : c.color};--c:${c.color}"><span>${esc(g.on ? g.code : "•")}</span></div>`;
+      if (DEBUG) {
+        const cross = document.createElement("i");
+        cross.className = "board-debug-cross";
+        cross.style.setProperty("--x", rec.x);
+        cross.style.setProperty("--y", rec.y);
+        box.appendChild(cross);
+      }
+      el.addEventListener("click", (e) => { e.stopPropagation(); openBiz(biz.id, true); });
+      box.appendChild(el);
+    });
+  }
+  function styleBoardPins() {
+    qsa(".board-pin").forEach((el) => {
+      const on = el.dataset.id === selectedId;
+      el.classList.toggle("on", on);
+      const pin = el.querySelector(".wpin");
+      if (pin) pin.classList.toggle("on", on);
+    });
+    qsa(".board-ad").forEach((el) => {
+      // title holds the name; match by aria
+    });
+    drawBoardAds(board());
+  }
+  function showBoard(b, fit) {
+    $("boardWrap").hidden = false;
+    $("map").hidden = true;
+    const { img } = boardEls();
+    const src = b.image + (b.image.includes("?") ? "&" : "?") + "v=20261205";
+    const needFit = fit !== false || img.getAttribute("src") !== src;
+    if (img.getAttribute("src") !== src) {
+      img.onload = () => { fitBoard(); };
+      img.src = src;
+      img.alt = b.label;
+    }
+    drawBoardGrid(b);
+    drawBoardAds(b);
+    drawBoardPins(b);
+    if (needFit && img.complete) fitBoard();
+    bindBoardGestures();
+  }
+
+  /* ---------- street (Leaflet) ---------- */
+  function resetStreetLayers() {
     if (pinLayer) pinLayer.clearLayers();
     if (gridLayer) gridLayer.clearLayers();
-    if (adLayer) adLayer.clearLayers();
     if (highlightLayer) highlightLayer.clearLayers();
     markers = {};
-    if (imageOverlay) {
-      map.removeLayer(imageOverlay);
-      imageOverlay = null;
-    }
-    if (streetTiles) {
+    if (streetTiles && map) {
       map.removeLayer(streetTiles);
       streetTiles = null;
     }
   }
-
-  function showMap(fit) {
-    const b = board();
-    resetLayers();
-    if (mode === "board") {
-      const bounds = L.latLngBounds([0, 0], [b.height, b.width]);
-      if (map.options.crs !== L.CRS.Simple) {
-        map.remove();
-        createMap("board");
-      }
-      imageOverlay = L.imageOverlay(b.image, bounds, { opacity: 1, interactive: false }).addTo(map);
-      if (fit !== false) map.fitBounds(bounds, { padding: [8, 8], animate: false });
-      drawBoardGrid(b);
-      drawAds(b);
-      drawBoardPins(b);
-    } else {
-      if (map.options.crs === L.CRS.Simple) {
-        map.remove();
-        createMap("street");
-      }
-      streetTiles = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        attribution: "&copy; OpenStreetMap contributors",
-        maxZoom: 19
-      }).addTo(map);
-      drawStreetGrid(b);
-      drawStreetPins(b);
-      if (fit !== false) fitStreet(b);
-    }
-    styleMarkers();
-    if (selectedId) highlightCell(BUSINESSES.find((x) => x.id === selectedId));
-    $("legendGrid").textContent = mode === "board"
-      ? `On this board, letters A–${letters(b.grid.cols).slice(-1)[0]} run left to right, numbers 1–${b.grid.rows} run top to bottom, over the illustrated map.`
-      : `Letters run west to east, numbers run north to south, over the ${b.town} street view.`;
-  }
-
-  function createMap(kind) {
-    const el = $("map");
-    if (kind === "board") {
-      map = L.map(el, {
-        crs: L.CRS.Simple,
-        minZoom: -2,
-        maxZoom: 3,
-        zoomSnap: 0.25,
-        attributionControl: false
-      });
-    } else {
-      map = L.map(el, { minZoom: 11, maxZoom: 19, zoomSnap: 0.5 });
-    }
+  function createStreetMap() {
+    if (map) return;
+    map = L.map($("map"), { minZoom: 11, maxZoom: 19, zoomSnap: 0.5 });
     pinLayer = L.layerGroup().addTo(map);
     gridLayer = L.layerGroup().addTo(map);
-    adLayer = L.layerGroup().addTo(map);
     highlightLayer = L.layerGroup().addTo(map);
-    map.on("click", (e) => {
-      // clicks on empty board don't close; backdrop does
-    });
-  }
-
-  function drawBoardGrid(b) {
-    const r = b.mapRect;
-    const x0 = r[0] * b.width, y0 = r[1] * b.height;
-    const x1 = r[2] * b.width, y1 = r[3] * b.height;
-    const cols = b.grid.cols, rows = b.grid.rows;
-    const style = { color: "rgba(28,46,94,.28)", weight: 1, dashArray: "4 6", interactive: false };
-    for (let i = 0; i <= cols; i++) {
-      const x = x0 + (x1 - x0) * (i / cols);
-      L.polyline([[y0, x], [y1, x]], style).addTo(gridLayer);
-    }
-    for (let j = 0; j <= rows; j++) {
-      const y = y0 + (y1 - y0) * (j / rows);
-      L.polyline([[y, x0], [y, x1]], style).addTo(gridLayer);
-    }
-    letters(cols).forEach((Ltr, i) => {
-      const x = x0 + (x1 - x0) * ((i + 0.5) / cols);
-      L.marker([y0 + 8, x], { icon: gridIcon(Ltr), interactive: false }).addTo(gridLayer);
-      L.marker([y1 - 8, x], { icon: gridIcon(Ltr), interactive: false }).addTo(gridLayer);
-    });
-    for (let j = 0; j < rows; j++) {
-      const y = y0 + (y1 - y0) * ((j + 0.5) / rows);
-      L.marker([y, x0 + 12], { icon: gridIcon(String(j + 1)), interactive: false }).addTo(gridLayer);
-      L.marker([y, x1 - 12], { icon: gridIcon(String(j + 1)), interactive: false }).addTo(gridLayer);
-    }
   }
   function gridIcon(text) {
     return L.divIcon({ className: "", html: `<span class="grid-label">${esc(text)}</span>`, iconSize: [18, 14], iconAnchor: [9, 7] });
+  }
+  function pinIcon(biz, on) {
+    const c = catOf(biz.category);
+    const g = displayCode(biz);
+    const label = g.on ? g.code : "•";
+    return L.divIcon({
+      className: "",
+      html: `<div class="wpin${on ? " on" : ""}" style="background:${c.color}"><span>${esc(label)}</span></div>`,
+      iconSize: [32, 32],
+      iconAnchor: [16, 32],
+      popupAnchor: [0, -32]
+    });
   }
   function drawStreetGrid(b) {
     const g = b.street;
@@ -425,32 +579,6 @@
       L.marker([lat, g.west], { icon: gridIcon(String(j + 1)), interactive: false }).addTo(gridLayer);
     }
   }
-
-  function pinIcon(biz, on) {
-    const c = catOf(biz.category);
-    const g = displayCode(biz);
-    const label = g.on ? g.code : "•";
-    return L.divIcon({
-      className: "",
-      html: `<div class="wpin${on ? " on" : ""}" style="background:${c.color}"><span>${esc(label)}</span></div>`,
-      iconSize: [32, 32],
-      iconAnchor: [16, 32],
-      popupAnchor: [0, -32]
-    });
-  }
-  function drawBoardPins(b) {
-    visibleList().forEach((biz) => {
-      if (biz.lat == null) return;
-      const p = projectToBoard(biz.lat, biz.lon, b);
-      if (!p) return;
-      // skip pins that land outside the illustrated map (or deep in a side panel)
-      if (p.x < b.mapRect[0] || p.x > b.mapRect[2] || p.y < b.mapRect[1] || p.y > b.mapRect[3]) return;
-      const m = L.marker([p.y * b.height, p.x * b.width], { icon: pinIcon(biz, biz.id === selectedId), zIndexOffset: biz.featured ? 200 : 0 });
-      m.on("click", () => openBiz(biz.id, true));
-      m.addTo(pinLayer);
-      markers[biz.id] = m;
-    });
-  }
   function drawStreetPins(b) {
     visibleList().forEach((biz) => {
       if (biz.lat == null) return;
@@ -466,45 +594,47 @@
       if (biz) markers[id].setIcon(pinIcon(biz, id === selectedId));
     });
   }
-  function drawAds(b) {
-    const slots = CONFIG.slots;
-    BUSINESSES.forEach((biz) => {
-      const slot = biz.ads && biz.ads[b.id];
-      if (!slot || !slots[slot]) return;
-      const [l, t, w, h] = slots[slot];
-      const bounds = L.latLngBounds([t * b.height, l * b.width], [(t + h) * b.height, (l + w) * b.width]);
-      const rect = L.rectangle(bounds, {
-        color: catOf(biz.category).color,
-        weight: 2,
-        opacity: 0,
-        fillOpacity: 0,
-        className: "ad-hit"
-      });
-      rect.on("mouseover", () => rect.setStyle({ opacity: 1, fillOpacity: 0.12, weight: 3 }));
-      rect.on("mouseout", () => rect.setStyle({ opacity: 0, fillOpacity: 0 }));
-      rect.on("click", () => openBiz(biz.id, true));
-      rect.addTo(adLayer);
-    });
-  }
   function highlightCell(biz) {
+    const hl = $("boardHighlight");
+    if (hl) hl.innerHTML = "";
     if (highlightLayer) highlightLayer.clearLayers();
     if (!biz) return;
     if (mode === "board") {
       const b = board();
-      const p = projectToBoard(biz.lat, biz.lon, b);
-      if (!p) return;
-      const cols = b.grid.cols, rows = b.grid.rows;
-      const c = Math.min(cols - 1, Math.max(0, Math.floor(p.fx * cols)));
-      const r = Math.min(rows - 1, Math.max(0, Math.floor(p.fy * rows)));
-      const x0 = b.mapRect[0] * b.width, y0 = b.mapRect[1] * b.height;
-      const cw = (b.mapRect[2] - b.mapRect[0]) * b.width / cols;
-      const rh = (b.mapRect[3] - b.mapRect[1]) * b.height / rows;
-      L.rectangle([[y0 + r * rh, x0 + c * cw], [y0 + (r + 1) * rh, x0 + (c + 1) * cw]], {
-        color: catOf(biz.category).color, weight: 3, fillOpacity: 0.14, interactive: false
-      }).addTo(highlightLayer);
-    } else if (biz.lat != null) {
+      const rec = pinRec(biz, b);
+      const c = catOf(biz.category);
+      if (rec && rec.on) {
+        const r = boardMapRect(b);
+        const cols = b.grid.cols, rows = b.grid.rows;
+        const fx = (rec.x - r[0]) / (r[2] - r[0]);
+        const fy = (rec.y - r[1]) / (r[3] - r[1]);
+        const ci = Math.min(cols - 1, Math.max(0, Math.floor(fx * cols)));
+        const ri = Math.min(rows - 1, Math.max(0, Math.floor(fy * rows)));
+        const cw = (r[2] - r[0]) / cols, rh = (r[3] - r[1]) / rows;
+        const el = document.createElement("div");
+        el.className = "board-hl";
+        el.style.setProperty("--l", r[0] + ci * cw);
+        el.style.setProperty("--t", r[1] + ri * rh);
+        el.style.setProperty("--w", cw);
+        el.style.setProperty("--h", rh);
+        el.style.setProperty("--c", c.color);
+        hl.appendChild(el);
+      } else if (biz.ads && biz.ads[b.id]) {
+        const s = slotRect(b, biz.ads[b.id]);
+        if (s) {
+          const el = document.createElement("div");
+          el.className = "board-hl";
+          el.style.setProperty("--l", s[0]);
+          el.style.setProperty("--t", s[1]);
+          el.style.setProperty("--w", s[2]);
+          el.style.setProperty("--h", s[3]);
+          el.style.setProperty("--c", c.color);
+          hl.appendChild(el);
+        }
+      }
+    } else if (biz.lat != null && map) {
       const b = board();
-      const g = b.street;
+      const g = streetGridFor(biz.lat, biz.lon, b.street) ? b.street : CONFIG.greaterFalmouth;
       const fx = (biz.lon - g.west) / (g.east - g.west);
       const fy = (g.north - biz.lat) / (g.north - g.south);
       if (fx < 0 || fx > 1 || fy < 0 || fy > 1) return;
@@ -522,6 +652,31 @@
     const g = b.street;
     map.fitBounds([[g.south, g.west], [g.north, g.east]], { padding: [20, 20], animate: false, maxZoom: 16 });
   }
+  function showStreet(b, fit) {
+    $("boardWrap").hidden = true;
+    $("map").hidden = false;
+    createStreetMap();
+    resetStreetLayers();
+    streetTiles = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
+      maxZoom: 19
+    }).addTo(map);
+    drawStreetGrid(b);
+    drawStreetPins(b);
+    if (fit !== false) fitStreet(b);
+    setTimeout(() => map.invalidateSize(), 60);
+    styleMarkers();
+  }
+
+  function showMap(fit) {
+    const b = board();
+    if (mode === "board") showBoard(b, fit);
+    else showStreet(b, fit);
+    if (selectedId) highlightCell(BUSINESSES.find((x) => x.id === selectedId));
+    $("legendGrid").textContent = mode === "board"
+      ? `On this board, letters A–${letters(b.grid.cols).slice(-1)[0]} run left to right, numbers 1–${b.grid.rows} run top to bottom, over the illustrated map. Off-board places use the street-map grid.`
+      : `Letters run west to east, numbers run north to south, over the ${b.town} street view.`;
+  }
 
   function syncToggles() {
     qsa("[data-town]").forEach((btn) => {
@@ -536,7 +691,6 @@
     });
     renderBoardSelect();
   }
-
   function refresh() {
     renderChips();
     renderBoardSelect();
@@ -572,10 +726,8 @@
     $("q").addEventListener("input", (e) => {
       query = e.target.value.trim().toLowerCase();
       renderList();
-      // re-pin to honor search
-      if (mode === "board") { pinLayer.clearLayers(); markers = {}; drawBoardPins(board()); }
-      else { pinLayer.clearLayers(); markers = {}; drawStreetPins(board()); }
-      styleMarkers();
+      if (mode === "board") drawBoardPins(board());
+      else { pinLayer.clearLayers(); markers = {}; drawStreetPins(board()); styleMarkers(); }
     });
     $("sort").addEventListener("change", (e) => { sortBy = e.target.value; renderList(); });
     $("list").addEventListener("click", (e) => {
@@ -595,16 +747,17 @@
 
   /* ---------- init ---------- */
   Promise.all([
-    fetch("data/config.json").then((r) => r.json()),
-    fetch("data/businesses.json").then((r) => r.json())
-  ]).then(([cfg, data]) => {
+    fetch("data/config.json?v=20261205").then((r) => r.json()),
+    fetch("data/businesses.json?v=20261205").then((r) => r.json()),
+    fetch("data/pins.json?v=20261205").then((r) => r.json())
+  ]).then(([cfg, data, pins]) => {
     CONFIG = cfg;
     BUSINESSES = data.businesses;
+    PINS = pins;
     CAT = Object.fromEntries(cfg.categories.map((c) => [c.id, c]));
     bind();
     renderChips();
     syncToggles();
-    createMap("board");
     renderList();
     showMap(true);
     const boot = (location.hash || "").replace(/^#/, "");

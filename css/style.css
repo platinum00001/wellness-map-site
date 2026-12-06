@@ -228,3 +228,126 @@ button { cursor: pointer; border: 0; background: none; }
   .brand .tag { display: none; }
   .top { gap: 10px; }
 }
+
+/* Aspect-locked print board (image + pins + ads + grid zoom as one layer) */
+.board-wrap {
+  position: absolute; inset: 0;
+  background: #d5dece;
+}
+.board-wrap[hidden], #map[hidden] { display: none !important; }
+.board-viewport {
+  position: absolute; inset: 8px;
+  overflow: hidden;
+  container-type: size;
+  touch-action: none;
+  cursor: grab;
+}
+.board-viewport.dragging { cursor: grabbing; }
+.board-world {
+  position: absolute;
+  left: 0; top: 0;
+  aspect-ratio: 17 / 11;
+  width: min(100cqw, calc(100cqh * 17 / 11));
+  height: auto;
+  transform-origin: 0 0;
+  will-change: transform;
+  user-select: none;
+}
+.board-world img {
+  width: 100%; height: 100%;
+  display: block;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.board-grid {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.board-ads, .board-pins, .board-highlight { position: absolute; inset: 0; }
+.board-ad {
+  position: absolute;
+  left: calc(var(--l) * 100%);
+  top: calc(var(--t) * 100%);
+  width: calc(var(--w) * 100%);
+  height: calc(var(--h) * 100%);
+  border-radius: 4px;
+  box-sizing: border-box;
+  cursor: pointer;
+  border: 2px solid transparent;
+  background: transparent;
+}
+.board-ad:hover, .board-ad.on {
+  border-color: var(--c, var(--navy));
+  background: color-mix(in srgb, var(--c, var(--navy)) 16%, transparent);
+}
+.board-pin {
+  position: absolute;
+  left: calc(var(--x) * 100%);
+  top: calc(var(--y) * 100%);
+  z-index: 3;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.board-pin.teardrop { transform: translate(-50%, -100%); }
+.board-pin.drawn { transform: translate(-50%, -50%); }
+.board-pin .wpin { pointer-events: none; }
+.board-pin.drawn .wpin {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  transform: none;
+  background: rgba(255,255,255,.2);
+  border: 2.5px solid var(--c, var(--navy));
+  box-shadow: 0 1px 3px rgba(0,0,0,.25);
+}
+.board-pin.drawn .wpin span { transform: none; font-size: 0; }
+.board-pin.drawn.on .wpin,
+.board-pin.drawn:hover .wpin {
+  background: var(--c, var(--navy));
+  box-shadow: 0 0 0 3px var(--navy), 0 2px 8px rgba(0,0,0,.35);
+}
+.board-pin.drawn.on .wpin span,
+.board-pin.drawn:hover .wpin span { font-size: 8px; }
+.board-hl {
+  position: absolute;
+  left: calc(var(--l) * 100%);
+  top: calc(var(--t) * 100%);
+  width: calc(var(--w) * 100%);
+  height: calc(var(--h) * 100%);
+  border: 3px solid var(--c, var(--navy));
+  background: color-mix(in srgb, var(--c, var(--navy)) 14%, transparent);
+  pointer-events: none;
+  box-sizing: border-box;
+}
+.board-zoom-ui {
+  position: absolute; left: 12px; bottom: 72px; z-index: 6;
+  display: flex; flex-direction: row; gap: 4px;
+}
+.board-zoom-ui button {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: rgba(255,250,243,.95); border: 1px solid var(--line);
+  color: var(--navy); font-weight: 800; font-size: 18px;
+  box-shadow: var(--shadow);
+}
+.board-zoom-ui button:hover { background: #fff; }
+.board-pin.debug::after {
+  content: attr(data-id);
+  position: absolute; left: 16px; top: -6px;
+  font: 700 9px/1 var(--sans); color: #c00;
+  background: rgba(255,255,255,.9); padding: 1px 3px;
+  white-space: nowrap; pointer-events: none;
+}
+.board-debug-cross {
+  position: absolute;
+  left: calc(var(--x) * 100%);
+  top: calc(var(--y) * 100%);
+  width: 12px; height: 12px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background:
+    linear-gradient(#c00,#c00) center/12px 1px no-repeat,
+    linear-gradient(#c00,#c00) center/1px 12px no-repeat;
+}

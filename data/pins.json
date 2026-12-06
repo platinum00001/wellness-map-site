@@ -1,0 +1,2526 @@
+{
+  "boards": {
+    "falmouth-downtown": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.709091
+      ],
+      "reserved": [
+        [
+          0.282353,
+          0.12,
+          0.717647,
+          0.224545
+        ],
+        [
+          0.114706,
+          0.636364,
+          0.423529,
+          0.701818
+        ]
+      ],
+      "warped": true,
+      "pins": {
+        "syren-harbour-bar-restaurant": {
+          "on": false,
+          "x": -0.287439,
+          "y": 1.097079,
+          "projected": true,
+          "edge": "SW"
+        },
+        "coffee-obsession": {
+          "on": false,
+          "x": -0.27779,
+          "y": 1.113166,
+          "projected": true,
+          "edge": "SW"
+        },
+        "landfall-restaurant": {
+          "on": false,
+          "x": -0.284701,
+          "y": 1.118942,
+          "projected": true,
+          "edge": "SW"
+        },
+        "maison-villatte": {
+          "on": false,
+          "x": -0.276125,
+          "y": 1.127239,
+          "projected": true,
+          "edge": "SW"
+        },
+        "pie-in-the-sky-bakery-cafe": {
+          "on": false,
+          "x": -0.267536,
+          "y": 1.127299,
+          "projected": true,
+          "edge": "SW"
+        },
+        "quahog-republic-leeside-pub": {
+          "on": false,
+          "x": -0.276614,
+          "y": 1.131028,
+          "projected": true,
+          "edge": "SW"
+        },
+        "quicks-hole-taqueria": {
+          "on": false,
+          "x": -0.276598,
+          "y": 1.118874,
+          "projected": true,
+          "edge": "SW"
+        },
+        "shuckers": {
+          "on": false,
+          "x": -0.293645,
+          "y": 1.087665,
+          "projected": true,
+          "edge": "SW"
+        },
+        "the-captain-kidd": {
+          "on": false,
+          "x": -0.292039,
+          "y": 1.094447,
+          "projected": true,
+          "edge": "SW"
+        },
+        "under-the-sun": {
+          "on": false,
+          "x": -0.27135,
+          "y": 1.120172,
+          "projected": true,
+          "edge": "SW"
+        },
+        "water-street-kitchen": {
+          "on": false,
+          "x": -0.284825,
+          "y": 1.107546,
+          "projected": true,
+          "edge": "SW"
+        },
+        "woods-hole-handworks": {
+          "on": false,
+          "x": -0.289231,
+          "y": 1.104587,
+          "projected": true,
+          "edge": "SW"
+        },
+        "woods-hole-inn": {
+          "on": false,
+          "x": -0.273744,
+          "y": 1.119614,
+          "projected": true,
+          "edge": "SW"
+        },
+        "woods-hole-market-general-store": {
+          "on": false,
+          "x": -0.293324,
+          "y": 1.092711,
+          "projected": true,
+          "edge": "SW"
+        },
+        "woods-hole-wellbeing": {
+          "on": false,
+          "x": -0.272923,
+          "y": 1.116496,
+          "projected": true,
+          "edge": "SW"
+        },
+        "yes-yoga-with-chelsea": {
+          "on": false,
+          "x": -0.287456,
+          "y": 1.100671,
+          "projected": true,
+          "edge": "SW"
+        },
+        "angela-tymrak-rn-licac": {
+          "on": true,
+          "x": 0.468504,
+          "y": 0.318862,
+          "projected": true
+        },
+        "bellezza-salon-medspa": {
+          "on": true,
+          "x": 0.334698,
+          "y": 0.386063,
+          "projected": true
+        },
+        "cafe-grounded": {
+          "on": true,
+          "x": 0.377314,
+          "y": 0.38504,
+          "projected": true
+        },
+        "cape-cod-healthcare-urgent-care-falmouth": {
+          "on": false,
+          "x": 0.698974,
+          "y": -0.083396,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-cod-medispa-cape-cod-aesthetics": {
+          "on": true,
+          "x": 0.434001,
+          "y": 0.36291,
+          "projected": true
+        },
+        "cape-island-cafe": {
+          "on": false,
+          "x": 0.48378,
+          "y": 0.062633,
+          "projected": true,
+          "edge": "N"
+        },
+        "corner-cycle": {
+          "on": true,
+          "x": 0.261101,
+          "y": 0.198042,
+          "projected": true
+        },
+        "daniel-gracie-academy-falmouth": {
+          "on": false,
+          "x": 0.699506,
+          "y": 0.17627,
+          "projected": true,
+          "edge": "N"
+        },
+        "devour-eatery": {
+          "on": true,
+          "x": 0.434001,
+          "y": 0.36291,
+          "projected": true
+        },
+        "euphoria-organic-hair-salon": {
+          "on": true,
+          "x": 0.393735,
+          "y": 0.387532,
+          "projected": true
+        },
+        "falmouth-physical-therapy": {
+          "on": false,
+          "x": 0.30999,
+          "y": 0.164557,
+          "projected": true,
+          "edge": "N"
+        },
+        "fitness-directions": {
+          "on": true,
+          "x": 0.765192,
+          "y": 0.308586,
+          "projected": true
+        },
+        "jones-dental-cape-cod": {
+          "on": true,
+          "x": 0.262907,
+          "y": 0.302484,
+          "projected": true
+        },
+        "main-street-barbershop": {
+          "on": true,
+          "x": 0.453205,
+          "y": 0.389142,
+          "projected": true
+        },
+        "mulcahy-family-chiropractic": {
+          "on": true,
+          "x": 0.70488,
+          "y": 0.309318,
+          "projected": true
+        },
+        "open-doors-yoga-studios-falmouth": {
+          "on": false,
+          "x": 0.696493,
+          "y": 0.136362,
+          "projected": true,
+          "edge": "N"
+        },
+        "recovery-in-motion-cape-cod": {
+          "on": true,
+          "x": 0.725899,
+          "y": 0.240157,
+          "projected": true
+        },
+        "rideaway-adventures": {
+          "on": false,
+          "x": 1.142634,
+          "y": 0.287034,
+          "projected": true,
+          "edge": "E"
+        },
+        "rocky-s-gym-fitness": {
+          "on": false,
+          "x": 1.253666,
+          "y": -0.345443,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rooted-hot-yoga-falmouth": {
+          "on": false,
+          "x": 0.65482,
+          "y": 0.133844,
+          "projected": true,
+          "edge": "N"
+        },
+        "sweat-studio-cape-cod": {
+          "on": true,
+          "x": 0.67618,
+          "y": 0.369131,
+          "projected": true
+        },
+        "tanorama-falmouth": {
+          "on": true,
+          "x": 0.447019,
+          "y": 0.390498,
+          "projected": true
+        },
+        "windfall-market": {
+          "on": true,
+          "x": 0.681986,
+          "y": 0.391322,
+          "projected": true
+        },
+        "anytime-fitness-falmouth": {
+          "on": true,
+          "x": 0.657878,
+          "y": 0.343926,
+          "projected": true
+        },
+        "bay-state-physical-therapy-falmouth": {
+          "on": false,
+          "x": 0.696493,
+          "y": 0.136362,
+          "projected": true,
+          "edge": "N"
+        },
+        "belonging-to-each-other": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "bravman-langston-associates": {
+          "on": true,
+          "x": 0.374628,
+          "y": 0.384891,
+          "projected": true
+        },
+        "calleen-s-day-spa": {
+          "on": false,
+          "x": 0.693889,
+          "y": -0.100232,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-behavioral-health-center": {
+          "on": false,
+          "x": 0.49824,
+          "y": 0.057823,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-edge-peptides": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "compass-therapies-monika-bang-campbell-licsw": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "cvs-pharmacy": {
+          "on": true,
+          "x": 0.663369,
+          "y": 0.113809,
+          "projected": true
+        },
+        "dasilva-farms": {
+          "on": false,
+          "x": 0.82848,
+          "y": -0.403781,
+          "projected": true,
+          "edge": "N"
+        },
+        "enea-physical-therapy-wellness": {
+          "on": false,
+          "x": 0.691999,
+          "y": 0.144573,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-dental-associates": {
+          "on": false,
+          "x": 0.475064,
+          "y": 0.081405,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-farmers-market": {
+          "on": true,
+          "x": 0.630623,
+          "y": 0.443766,
+          "projected": true
+        },
+        "falmouth-pilates": {
+          "on": false,
+          "x": 0.697431,
+          "y": 0.157511,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-public-library": {
+          "on": true,
+          "x": 0.382342,
+          "y": 0.34454,
+          "projected": true
+        },
+        "falmouth-sports-center-health-club": {
+          "on": true,
+          "x": 0.245935,
+          "y": 0.173768,
+          "projected": true
+        },
+        "falmouth-taekwondo": {
+          "on": true,
+          "x": 0.725899,
+          "y": 0.240157,
+          "projected": true
+        },
+        "falmouth-taxi": {
+          "on": true,
+          "x": 0.324717,
+          "y": 0.390119,
+          "projected": true
+        },
+        "friends-of-falmouth-dogs": {
+          "on": false,
+          "x": 0.310837,
+          "y": -1.075651,
+          "projected": true,
+          "edge": "N"
+        },
+        "gallagher-family-chiropractic": {
+          "on": true,
+          "x": 0.279784,
+          "y": 0.184152,
+          "projected": true
+        },
+        "gosnold-counseling-center-falmouth": {
+          "on": false,
+          "x": 0.365543,
+          "y": 0.002745,
+          "projected": true,
+          "edge": "N"
+        },
+        "headlines-salon-and-day-spa": {
+          "on": true,
+          "x": 0.323639,
+          "y": 0.360713,
+          "projected": true
+        },
+        "higher-ground-fitness-falmouth": {
+          "on": false,
+          "x": 0.66769,
+          "y": 0.165073,
+          "projected": true,
+          "edge": "N"
+        },
+        "holiday-cycles-of-falmouth-heights": {
+          "on": true,
+          "x": 0.618478,
+          "y": 0.517547,
+          "projected": true
+        },
+        "holistic-massage-and-wellness-lisa-cotto-lmt": {
+          "on": true,
+          "x": 0.315235,
+          "y": 0.354964,
+          "projected": true
+        },
+        "lift-aerial-yoga-loft": {
+          "on": false,
+          "x": 1.381705,
+          "y": -1.700322,
+          "projected": true,
+          "edge": "NE"
+        },
+        "macdonald-chiropractic": {
+          "on": false,
+          "x": 0.506099,
+          "y": 0.162942,
+          "projected": true,
+          "edge": "N"
+        },
+        "nara-margolin-acupuncture": {
+          "on": true,
+          "x": 0.730435,
+          "y": 0.35063,
+          "projected": true
+        },
+        "natalia-ribeiro-aesthetic": {
+          "on": true,
+          "x": 0.315235,
+          "y": 0.354964,
+          "projected": true
+        },
+        "peace-love-sup": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "pia-mezzacappa-l-ac": {
+          "on": false,
+          "x": 0.391262,
+          "y": -0.117504,
+          "projected": true,
+          "edge": "N"
+        },
+        "pickle-jar-kitchen": {
+          "on": true,
+          "x": 0.246407,
+          "y": 0.302661,
+          "projected": true
+        },
+        "planet-fitness-falmouth": {
+          "on": false,
+          "x": 0.750084,
+          "y": 0.212055,
+          "projected": true,
+          "reason": "in-ad-slot"
+        },
+        "refuge-fitness": {
+          "on": true,
+          "x": 0.447019,
+          "y": 0.390498,
+          "projected": true
+        },
+        "relax-renew-day-spa": {
+          "on": false,
+          "x": 0.168141,
+          "y": -1.067484,
+          "projected": true,
+          "edge": "N"
+        },
+        "relaxing-therapeutic-massage": {
+          "on": true,
+          "x": 0.315235,
+          "y": 0.354964,
+          "projected": true
+        },
+        "root-to-rise": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "seven-stars-academy-of-martial-arts": {
+          "on": false,
+          "x": 0.673018,
+          "y": 0.162483,
+          "projected": true,
+          "edge": "N"
+        },
+        "sl-sprays": {
+          "on": true,
+          "x": 0.764531,
+          "y": 0.273422,
+          "projected": true
+        },
+        "the-blended-berry-falmouth": {
+          "on": false,
+          "x": 0.674533,
+          "y": 0.160114,
+          "projected": true,
+          "edge": "N"
+        },
+        "the-clam-man": {
+          "on": true,
+          "x": 0.507928,
+          "y": 0.331623,
+          "projected": true,
+          "drawn": true,
+          "number": 1
+        },
+        "thumbtastic-of-cape-cod": {
+          "on": false,
+          "x": 0.750144,
+          "y": 0.137837,
+          "projected": true,
+          "reason": "in-ad-slot"
+        },
+        "tjo-sports-falmouth": {
+          "on": true,
+          "x": 0.245936,
+          "y": 0.17376,
+          "projected": true
+        },
+        "uptownbody-cape-cod": {
+          "on": false,
+          "x": 0.387243,
+          "y": 0.01375,
+          "projected": true,
+          "edge": "N"
+        },
+        "vital-nutrition": {
+          "on": false,
+          "x": 0.504309,
+          "y": 0.02769,
+          "projected": true,
+          "edge": "N"
+        },
+        "walgreens": {
+          "on": true,
+          "x": 0.590577,
+          "y": 0.340544,
+          "projected": true
+        },
+        "walko-chiropractic-nutrition": {
+          "on": false,
+          "x": 0.675567,
+          "y": 0.149359,
+          "projected": true,
+          "edge": "N"
+        },
+        "family-kung-fu-wellness": {
+          "on": false,
+          "x": 1.671103,
+          "y": -1.41986,
+          "projected": true,
+          "edge": "NE"
+        },
+        "route-28-auto-center": {
+          "on": false,
+          "x": 1.235933,
+          "y": -0.367758,
+          "projected": true,
+          "edge": "NE"
+        }
+      }
+    },
+    "falmouth-town": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.685294,
+          0.7,
+          0.885294,
+          0.877273
+        ],
+        [
+          0.482353,
+          0.681818,
+          0.676471,
+          0.877273
+        ],
+        [
+          0.685294,
+          0.431818,
+          0.885294,
+          0.659091
+        ],
+        [
+          0.476471,
+          0.45,
+          0.682353,
+          0.654545
+        ],
+        [
+          0.117647,
+          0.82,
+          0.402941,
+          0.876364
+        ],
+        [
+          0.282353,
+          0.12,
+          0.717647,
+          0.224545
+        ]
+      ],
+      "warped": false,
+      "pins": {
+        "syren-harbour-bar-restaurant": {
+          "on": true,
+          "x": 0.151841,
+          "y": 0.690694,
+          "projected": true
+        },
+        "coffee-obsession": {
+          "on": true,
+          "x": 0.156993,
+          "y": 0.699283,
+          "projected": true
+        },
+        "landfall-restaurant": {
+          "on": true,
+          "x": 0.153303,
+          "y": 0.702366,
+          "projected": true
+        },
+        "maison-villatte": {
+          "on": true,
+          "x": 0.157881,
+          "y": 0.706796,
+          "projected": true
+        },
+        "pie-in-the-sky-bakery-cafe": {
+          "on": true,
+          "x": 0.162467,
+          "y": 0.706828,
+          "projected": true
+        },
+        "quahog-republic-leeside-pub": {
+          "on": true,
+          "x": 0.157621,
+          "y": 0.708818,
+          "projected": true
+        },
+        "quicks-hole-taqueria": {
+          "on": true,
+          "x": 0.157629,
+          "y": 0.70233,
+          "projected": true
+        },
+        "shuckers": {
+          "on": true,
+          "x": 0.148528,
+          "y": 0.685669,
+          "projected": true
+        },
+        "the-captain-kidd": {
+          "on": true,
+          "x": 0.149386,
+          "y": 0.689289,
+          "projected": true
+        },
+        "under-the-sun": {
+          "on": true,
+          "x": 0.160431,
+          "y": 0.703023,
+          "projected": true
+        },
+        "water-street-kitchen": {
+          "on": true,
+          "x": 0.153237,
+          "y": 0.696282,
+          "projected": true
+        },
+        "woods-hole-handworks": {
+          "on": true,
+          "x": 0.150885,
+          "y": 0.694703,
+          "projected": true
+        },
+        "woods-hole-inn": {
+          "on": true,
+          "x": 0.159153,
+          "y": 0.702725,
+          "projected": true
+        },
+        "woods-hole-market-general-store": {
+          "on": true,
+          "x": 0.1487,
+          "y": 0.688362,
+          "projected": true
+        },
+        "woods-hole-wellbeing": {
+          "on": true,
+          "x": 0.159591,
+          "y": 0.70106,
+          "projected": true
+        },
+        "yes-yoga-with-chelsea": {
+          "on": true,
+          "x": 0.151832,
+          "y": 0.692612,
+          "projected": true
+        },
+        "angela-tymrak-rn-licac": {
+          "on": true,
+          "x": 0.560784,
+          "y": 0.268963,
+          "projected": true
+        },
+        "bellezza-salon-medspa": {
+          "on": true,
+          "x": 0.529444,
+          "y": 0.289263,
+          "projected": true
+        },
+        "cafe-grounded": {
+          "on": true,
+          "x": 0.540598,
+          "y": 0.287613,
+          "projected": true
+        },
+        "cape-cod-healthcare-urgent-care-falmouth": {
+          "on": false,
+          "x": 0.678345,
+          "y": 0.060476,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-cod-medispa-cape-cod-aesthetics": {
+          "on": true,
+          "x": 0.553787,
+          "y": 0.280249,
+          "projected": true
+        },
+        "cape-island-cafe": {
+          "on": false,
+          "x": 0.563575,
+          "y": 0.139521,
+          "projected": true,
+          "edge": "N"
+        },
+        "corner-cycle": {
+          "on": true,
+          "x": 0.495178,
+          "y": 0.226091,
+          "projected": true
+        },
+        "daniel-gracie-academy-falmouth": {
+          "on": false,
+          "x": 0.644822,
+          "y": 0.209435,
+          "projected": true,
+          "edge": "N"
+        },
+        "devour-eatery": {
+          "on": true,
+          "x": 0.553787,
+          "y": 0.280249,
+          "projected": true
+        },
+        "euphoria-organic-hair-salon": {
+          "on": true,
+          "x": 0.544274,
+          "y": 0.288116,
+          "projected": true
+        },
+        "falmouth-physical-therapy": {
+          "on": false,
+          "x": 0.501657,
+          "y": 0.207605,
+          "projected": true,
+          "edge": "N"
+        },
+        "fitness-directions": {
+          "on": true,
+          "x": 0.63926,
+          "y": 0.267662,
+          "projected": true
+        },
+        "jones-dental-cape-cod": {
+          "on": true,
+          "x": 0.514913,
+          "y": 0.265268,
+          "projected": true
+        },
+        "main-street-barbershop": {
+          "on": true,
+          "x": 0.557224,
+          "y": 0.287937,
+          "projected": true
+        },
+        "mulcahy-family-chiropractic": {
+          "on": true,
+          "x": 0.61252,
+          "y": 0.267203,
+          "projected": true
+        },
+        "open-doors-yoga-studios-falmouth": {
+          "on": false,
+          "x": 0.662331,
+          "y": 0.180627,
+          "projected": true,
+          "edge": "N"
+        },
+        "recovery-in-motion-cape-cod": {
+          "on": true,
+          "x": 0.62507,
+          "y": 0.245371,
+          "projected": true
+        },
+        "rideaway-adventures": {
+          "on": true,
+          "x": 0.838463,
+          "y": 0.258237,
+          "projected": true
+        },
+        "rocky-s-gym-fitness": {
+          "on": false,
+          "x": 0.974589,
+          "y": -0.079423,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rooted-hot-yoga-falmouth": {
+          "on": false,
+          "x": 0.640844,
+          "y": 0.181454,
+          "projected": true,
+          "edge": "N"
+        },
+        "sweat-studio-cape-cod": {
+          "on": true,
+          "x": 0.608583,
+          "y": 0.28493,
+          "projected": true
+        },
+        "tanorama-falmouth": {
+          "on": true,
+          "x": 0.555882,
+          "y": 0.28842,
+          "projected": true
+        },
+        "windfall-market": {
+          "on": true,
+          "x": 0.616218,
+          "y": 0.294712,
+          "projected": true
+        },
+        "anytime-fitness-falmouth": {
+          "on": true,
+          "x": 0.600545,
+          "y": 0.276377,
+          "projected": true
+        },
+        "bay-state-physical-therapy-falmouth": {
+          "on": false,
+          "x": 0.662331,
+          "y": 0.180627,
+          "projected": true,
+          "edge": "N"
+        },
+        "belonging-to-each-other": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "bravman-langston-associates": {
+          "on": true,
+          "x": 0.539966,
+          "y": 0.287623,
+          "projected": true
+        },
+        "calleen-s-day-spa": {
+          "on": false,
+          "x": 0.675677,
+          "y": 0.051488,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-behavioral-health-center": {
+          "on": false,
+          "x": 0.571006,
+          "y": 0.136748,
+          "projected": true,
+          "edge": "N"
+        },
+        "cape-edge-peptides": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "compass-therapies-monika-bang-campbell-licsw": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "cvs-pharmacy": {
+          "on": false,
+          "x": 0.650224,
+          "y": 0.167914,
+          "projected": true,
+          "edge": "N"
+        },
+        "dasilva-farms": {
+          "on": false,
+          "x": 0.747596,
+          "y": -0.110567,
+          "projected": true,
+          "edge": "N"
+        },
+        "enea-physical-therapy-wellness": {
+          "on": false,
+          "x": 0.657368,
+          "y": 0.186215,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-dental-associates": {
+          "on": false,
+          "x": 0.559236,
+          "y": 0.150778,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-farmers-market": {
+          "on": true,
+          "x": 0.619982,
+          "y": 0.328363,
+          "projected": true
+        },
+        "falmouth-pilates": {
+          "on": false,
+          "x": 0.65521,
+          "y": 0.194773,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-public-library": {
+          "on": true,
+          "x": 0.543643,
+          "y": 0.275658,
+          "projected": true
+        },
+        "falmouth-sports-center-health-club": {
+          "on": false,
+          "x": 0.46538,
+          "y": 0.203755,
+          "projected": true,
+          "edge": "N"
+        },
+        "falmouth-taekwondo": {
+          "on": true,
+          "x": 0.62507,
+          "y": 0.245371,
+          "projected": true
+        },
+        "falmouth-taxi": {
+          "on": true,
+          "x": 0.525828,
+          "y": 0.2913,
+          "projected": true
+        },
+        "friends-of-falmouth-dogs": {
+          "on": false,
+          "x": 0.471242,
+          "y": -0.469258,
+          "projected": true,
+          "edge": "N"
+        },
+        "gallagher-family-chiropractic": {
+          "on": false,
+          "x": 0.497572,
+          "y": 0.219147,
+          "projected": true,
+          "edge": "N"
+        },
+        "gosnold-counseling-center-falmouth": {
+          "on": false,
+          "x": 0.501069,
+          "y": 0.106504,
+          "projected": true,
+          "edge": "N"
+        },
+        "headlines-salon-and-day-spa": {
+          "on": true,
+          "x": 0.529158,
+          "y": 0.281077,
+          "projected": true
+        },
+        "higher-ground-fitness-falmouth": {
+          "on": false,
+          "x": 0.631642,
+          "y": 0.205928,
+          "projected": true,
+          "edge": "N"
+        },
+        "holiday-cycles-of-falmouth-heights": {
+          "on": true,
+          "x": 0.632267,
+          "y": 0.380337,
+          "projected": true
+        },
+        "holistic-massage-and-wellness-lisa-cotto-lmt": {
+          "on": true,
+          "x": 0.527387,
+          "y": 0.279522,
+          "projected": true
+        },
+        "lift-aerial-yoga-loft": {
+          "on": false,
+          "x": 1.042945,
+          "y": -0.80275,
+          "projected": true,
+          "edge": "NE"
+        },
+        "macdonald-chiropractic": {
+          "on": false,
+          "x": 0.569343,
+          "y": 0.221631,
+          "projected": true,
+          "edge": "N"
+        },
+        "nara-margolin-acupuncture": {
+          "on": true,
+          "x": 0.626898,
+          "y": 0.281097,
+          "projected": true
+        },
+        "natalia-ribeiro-aesthetic": {
+          "on": true,
+          "x": 0.527387,
+          "y": 0.279522,
+          "projected": true
+        },
+        "peace-love-sup": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "pia-mezzacappa-l-ac": {
+          "on": false,
+          "x": 0.514195,
+          "y": 0.042267,
+          "projected": true,
+          "edge": "N"
+        },
+        "pickle-jar-kitchen": {
+          "on": true,
+          "x": 0.509218,
+          "y": 0.265374,
+          "projected": true
+        },
+        "planet-fitness-falmouth": {
+          "on": true,
+          "x": 0.656292,
+          "y": 0.22704,
+          "projected": true
+        },
+        "refuge-fitness": {
+          "on": true,
+          "x": 0.555882,
+          "y": 0.28842,
+          "projected": true
+        },
+        "relax-renew-day-spa": {
+          "on": false,
+          "x": 0.395061,
+          "y": -0.464898,
+          "projected": true,
+          "edge": "N"
+        },
+        "relaxing-therapeutic-massage": {
+          "on": true,
+          "x": 0.527387,
+          "y": 0.279522,
+          "projected": true
+        },
+        "root-to-rise": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "seven-stars-academy-of-martial-arts": {
+          "on": false,
+          "x": 0.63712,
+          "y": 0.202363,
+          "projected": true,
+          "edge": "N"
+        },
+        "sl-sprays": {
+          "on": true,
+          "x": 0.639955,
+          "y": 0.255481,
+          "projected": true
+        },
+        "the-blended-berry-falmouth": {
+          "on": false,
+          "x": 0.639723,
+          "y": 0.199957,
+          "projected": true,
+          "edge": "N"
+        },
+        "the-clam-man": {
+          "on": true,
+          "x": 0.568188,
+          "y": 0.272074,
+          "projected": true,
+          "drawn": true,
+          "number": 1
+        },
+        "thumbtastic-of-cape-cod": {
+          "on": false,
+          "x": 0.690012,
+          "y": 0.179712,
+          "projected": true,
+          "edge": "N"
+        },
+        "tjo-sports-falmouth": {
+          "on": false,
+          "x": 0.465377,
+          "y": 0.203749,
+          "projected": true,
+          "edge": "N"
+        },
+        "uptownbody-cape-cod": {
+          "on": true,
+          "x": 0.512696,
+          "y": 0.112422,
+          "projected": true
+        },
+        "vital-nutrition": {
+          "on": false,
+          "x": 0.574333,
+          "y": 0.120012,
+          "projected": true,
+          "edge": "N"
+        },
+        "walgreens": {
+          "on": true,
+          "x": 0.584642,
+          "y": 0.274646,
+          "projected": true
+        },
+        "walko-chiropractic-nutrition": {
+          "on": false,
+          "x": 0.646256,
+          "y": 0.191041,
+          "projected": true,
+          "edge": "N"
+        },
+        "family-kung-fu-wellness": {
+          "on": false,
+          "x": 1.197445,
+          "y": -0.65302,
+          "projected": true,
+          "edge": "NE"
+        },
+        "route-28-auto-center": {
+          "on": false,
+          "x": 0.965122,
+          "y": -0.091336,
+          "projected": true,
+          "edge": "NE"
+        }
+      }
+    },
+    "woods-hole": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.282353,
+          0.12,
+          0.717647,
+          0.224545
+        ]
+      ],
+      "warped": false,
+      "pins": {
+        "syren-harbour-bar-restaurant": {
+          "on": true,
+          "x": 0.466828,
+          "y": 0.428247,
+          "projected": true
+        },
+        "coffee-obsession": {
+          "on": true,
+          "x": 0.490402,
+          "y": 0.449261,
+          "projected": true,
+          "projected_x": 0.492958,
+          "projected_y": 0.47181,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 75.5
+        },
+        "landfall-restaurant": {
+          "on": true,
+          "x": 0.478285,
+          "y": 0.486477,
+          "projected": true,
+          "projected_x": 0.474243,
+          "projected_y": 0.487451,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 20.9
+        },
+        "maison-villatte": {
+          "on": true,
+          "x": 0.499516,
+          "y": 0.511065,
+          "projected": true,
+          "projected_x": 0.497466,
+          "projected_y": 0.509921,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 11.1
+        },
+        "pie-in-the-sky-bakery-cafe": {
+          "on": true,
+          "x": 0.523929,
+          "y": 0.532343,
+          "projected": true,
+          "projected_x": 0.520727,
+          "projected_y": 0.510083,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 75.3
+        },
+        "quahog-republic-leeside-pub": {
+          "on": true,
+          "x": 0.487825,
+          "y": 0.5132,
+          "projected": true,
+          "projected_x": 0.496144,
+          "projected_y": 0.52018,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 48.3
+        },
+        "quicks-hole-taqueria": {
+          "on": true,
+          "x": 0.495145,
+          "y": 0.486718,
+          "projected": true,
+          "projected_x": 0.496185,
+          "projected_y": 0.487267,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 5.6
+        },
+        "shuckers": {
+          "on": true,
+          "x": 0.443285,
+          "y": 0.391507,
+          "projected": true,
+          "projected_x": 0.450023,
+          "projected_y": 0.402754,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 50.6
+        },
+        "the-captain-kidd": {
+          "on": true,
+          "x": 0.454371,
+          "y": 0.42112,
+          "projected": true
+        },
+        "under-the-sun": {
+          "on": true,
+          "x": 0.515605,
+          "y": 0.4852,
+          "projected": true,
+          "projected_x": 0.510398,
+          "projected_y": 0.490783,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 32.3
+        },
+        "water-street-kitchen": {
+          "on": true,
+          "x": 0.473906,
+          "y": 0.456591,
+          "projected": true
+        },
+        "woods-hole-handworks": {
+          "on": true,
+          "x": 0.4485,
+          "y": 0.450295,
+          "projected": true,
+          "projected_x": 0.461977,
+          "projected_y": 0.448579,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 69.0
+        },
+        "woods-hole-inn": {
+          "on": true,
+          "x": 0.505513,
+          "y": 0.491718,
+          "projected": true,
+          "projected_x": 0.503916,
+          "projected_y": 0.489272,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 11.5
+        },
+        "woods-hole-market-general-store": {
+          "on": true,
+          "x": 0.436701,
+          "y": 0.409623,
+          "projected": true,
+          "projected_x": 0.450892,
+          "projected_y": 0.416418,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 75.8
+        },
+        "woods-hole-wellbeing": {
+          "on": true,
+          "x": 0.514723,
+          "y": 0.468828,
+          "projected": true,
+          "projected_x": 0.506139,
+          "projected_y": 0.480827,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 59.0
+        },
+        "yes-yoga-with-chelsea": {
+          "on": true,
+          "x": 0.466783,
+          "y": 0.437975,
+          "projected": true
+        },
+        "angela-tymrak-rn-licac": {
+          "on": false,
+          "x": 2.541162,
+          "y": -1.710954,
+          "projected": true,
+          "edge": "NE"
+        },
+        "bellezza-salon-medspa": {
+          "on": false,
+          "x": 2.382194,
+          "y": -1.607988,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cafe-grounded": {
+          "on": false,
+          "x": 2.438769,
+          "y": -1.616356,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-cod-healthcare-urgent-care-falmouth": {
+          "on": false,
+          "x": 3.137482,
+          "y": -2.768493,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-cod-medispa-cape-cod-aesthetics": {
+          "on": false,
+          "x": 2.505671,
+          "y": -1.653707,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-island-cafe": {
+          "on": false,
+          "x": 2.555319,
+          "y": -2.367543,
+          "projected": true,
+          "edge": "NE"
+        },
+        "corner-cycle": {
+          "on": false,
+          "x": 2.208379,
+          "y": -1.928423,
+          "projected": true,
+          "edge": "NE"
+        },
+        "daniel-gracie-academy-falmouth": {
+          "on": false,
+          "x": 2.967439,
+          "y": -2.012907,
+          "projected": true,
+          "edge": "NE"
+        },
+        "devour-eatery": {
+          "on": false,
+          "x": 2.505671,
+          "y": -1.653707,
+          "projected": true,
+          "edge": "NE"
+        },
+        "euphoria-organic-hair-salon": {
+          "on": false,
+          "x": 2.457414,
+          "y": -1.613802,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-physical-therapy": {
+          "on": false,
+          "x": 2.241246,
+          "y": -2.022192,
+          "projected": true,
+          "edge": "NE"
+        },
+        "fitness-directions": {
+          "on": false,
+          "x": 2.939226,
+          "y": -1.717556,
+          "projected": true,
+          "edge": "NE"
+        },
+        "jones-dental-cape-cod": {
+          "on": false,
+          "x": 2.308484,
+          "y": -1.729698,
+          "projected": true,
+          "edge": "NE"
+        },
+        "main-street-barbershop": {
+          "on": false,
+          "x": 2.523104,
+          "y": -1.614712,
+          "projected": true,
+          "edge": "NE"
+        },
+        "mulcahy-family-chiropractic": {
+          "on": false,
+          "x": 2.80359,
+          "y": -1.719884,
+          "projected": true,
+          "edge": "NE"
+        },
+        "open-doors-yoga-studios-falmouth": {
+          "on": false,
+          "x": 3.056251,
+          "y": -2.159035,
+          "projected": true,
+          "edge": "NE"
+        },
+        "recovery-in-motion-cape-cod": {
+          "on": false,
+          "x": 2.867251,
+          "y": -1.830628,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rideaway-adventures": {
+          "on": false,
+          "x": 3.949668,
+          "y": -1.765363,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rocky-s-gym-fitness": {
+          "on": false,
+          "x": 4.640158,
+          "y": -3.478119,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rooted-hot-yoga-falmouth": {
+          "on": false,
+          "x": 2.947261,
+          "y": -2.154842,
+          "projected": true,
+          "edge": "NE"
+        },
+        "sweat-studio-cape-cod": {
+          "on": false,
+          "x": 2.783617,
+          "y": -1.629964,
+          "projected": true,
+          "edge": "NE"
+        },
+        "tanorama-falmouth": {
+          "on": false,
+          "x": 2.516295,
+          "y": -1.612262,
+          "projected": true,
+          "edge": "NE"
+        },
+        "windfall-market": {
+          "on": false,
+          "x": 2.822348,
+          "y": -1.580346,
+          "projected": true,
+          "edge": "NE"
+        },
+        "anytime-fitness-falmouth": {
+          "on": false,
+          "x": 2.742849,
+          "y": -1.673348,
+          "projected": true,
+          "edge": "NE"
+        },
+        "bay-state-physical-therapy-falmouth": {
+          "on": false,
+          "x": 3.056251,
+          "y": -2.159035,
+          "projected": true,
+          "edge": "NE"
+        },
+        "belonging-to-each-other": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "bravman-langston-associates": {
+          "on": false,
+          "x": 2.435562,
+          "y": -1.616304,
+          "projected": true,
+          "edge": "NE"
+        },
+        "calleen-s-day-spa": {
+          "on": false,
+          "x": 3.123948,
+          "y": -2.814085,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-behavioral-health-center": {
+          "on": false,
+          "x": 2.593011,
+          "y": -2.381608,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-edge-peptides": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "compass-therapies-monika-bang-campbell-licsw": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "cvs-pharmacy": {
+          "on": false,
+          "x": 2.994842,
+          "y": -2.223521,
+          "projected": true,
+          "edge": "NE"
+        },
+        "dasilva-farms": {
+          "on": false,
+          "x": 3.488751,
+          "y": -3.636099,
+          "projected": true,
+          "edge": "NE"
+        },
+        "enea-physical-therapy-wellness": {
+          "on": false,
+          "x": 3.03108,
+          "y": -2.130692,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-dental-associates": {
+          "on": false,
+          "x": 2.533311,
+          "y": -2.31044,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-farmers-market": {
+          "on": false,
+          "x": 2.841441,
+          "y": -1.409656,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-pilates": {
+          "on": false,
+          "x": 3.02013,
+          "y": -2.08728,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-public-library": {
+          "on": false,
+          "x": 2.454216,
+          "y": -1.676995,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-sports-center-health-club": {
+          "on": false,
+          "x": 2.057233,
+          "y": -2.04172,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-taekwondo": {
+          "on": false,
+          "x": 2.867251,
+          "y": -1.830628,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-taxi": {
+          "on": false,
+          "x": 2.363848,
+          "y": -1.597653,
+          "projected": true,
+          "edge": "NE"
+        },
+        "friends-of-falmouth-dogs": {
+          "on": false,
+          "x": 2.086966,
+          "y": -5.455531,
+          "projected": true,
+          "edge": "NE"
+        },
+        "gallagher-family-chiropractic": {
+          "on": false,
+          "x": 2.220522,
+          "y": -1.963643,
+          "projected": true,
+          "edge": "NE"
+        },
+        "gosnold-counseling-center-falmouth": {
+          "on": false,
+          "x": 2.238263,
+          "y": -2.53502,
+          "projected": true,
+          "edge": "NE"
+        },
+        "headlines-salon-and-day-spa": {
+          "on": false,
+          "x": 2.380742,
+          "y": -1.649508,
+          "projected": true,
+          "edge": "NE"
+        },
+        "higher-ground-fitness-falmouth": {
+          "on": false,
+          "x": 2.900582,
+          "y": -2.030695,
+          "projected": true,
+          "edge": "NE"
+        },
+        "holiday-cycles-of-falmouth-heights": {
+          "on": false,
+          "x": 2.903754,
+          "y": -1.146021,
+          "projected": true,
+          "edge": "NE"
+        },
+        "holistic-massage-and-wellness-lisa-cotto-lmt": {
+          "on": false,
+          "x": 2.371759,
+          "y": -1.657395,
+          "projected": true,
+          "edge": "NE"
+        },
+        "lift-aerial-yoga-loft": {
+          "on": false,
+          "x": 4.986891,
+          "y": -7.147149,
+          "projected": true,
+          "edge": "NE"
+        },
+        "macdonald-chiropractic": {
+          "on": false,
+          "x": 2.584575,
+          "y": -1.951046,
+          "projected": true,
+          "edge": "NE"
+        },
+        "nara-margolin-acupuncture": {
+          "on": false,
+          "x": 2.876519,
+          "y": -1.649407,
+          "projected": true,
+          "edge": "NE"
+        },
+        "natalia-ribeiro-aesthetic": {
+          "on": false,
+          "x": 2.371759,
+          "y": -1.657395,
+          "projected": true,
+          "edge": "NE"
+        },
+        "peace-love-sup": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "pia-mezzacappa-l-ac": {
+          "on": false,
+          "x": 2.304841,
+          "y": -2.860858,
+          "projected": true,
+          "edge": "NE"
+        },
+        "pickle-jar-kitchen": {
+          "on": false,
+          "x": 2.279597,
+          "y": -1.729164,
+          "projected": true,
+          "edge": "NE"
+        },
+        "planet-fitness-falmouth": {
+          "on": false,
+          "x": 3.025622,
+          "y": -1.92361,
+          "projected": true,
+          "edge": "NE"
+        },
+        "refuge-fitness": {
+          "on": false,
+          "x": 2.516295,
+          "y": -1.612262,
+          "projected": true,
+          "edge": "NE"
+        },
+        "relax-renew-day-spa": {
+          "on": false,
+          "x": 1.700544,
+          "y": -5.433416,
+          "projected": true,
+          "edge": "NE"
+        },
+        "relaxing-therapeutic-massage": {
+          "on": false,
+          "x": 2.371759,
+          "y": -1.657395,
+          "projected": true,
+          "edge": "NE"
+        },
+        "root-to-rise": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "seven-stars-academy-of-martial-arts": {
+          "on": false,
+          "x": 2.928374,
+          "y": -2.048781,
+          "projected": true,
+          "edge": "NE"
+        },
+        "sl-sprays": {
+          "on": false,
+          "x": 2.94275,
+          "y": -1.779343,
+          "projected": true,
+          "edge": "NE"
+        },
+        "the-blended-berry-falmouth": {
+          "on": false,
+          "x": 2.941574,
+          "y": -2.060984,
+          "projected": true,
+          "edge": "NE"
+        },
+        "the-clam-man": {
+          "on": false,
+          "x": 2.578719,
+          "y": -1.695176,
+          "projected": true,
+          "edge": "NE"
+        },
+        "thumbtastic-of-cape-cod": {
+          "on": false,
+          "x": 3.196662,
+          "y": -2.163678,
+          "projected": true,
+          "edge": "NE"
+        },
+        "tjo-sports-falmouth": {
+          "on": false,
+          "x": 2.057215,
+          "y": -2.041749,
+          "projected": true,
+          "edge": "NE"
+        },
+        "uptownbody-cape-cod": {
+          "on": false,
+          "x": 2.297238,
+          "y": -2.505001,
+          "projected": true,
+          "edge": "NE"
+        },
+        "vital-nutrition": {
+          "on": false,
+          "x": 2.609886,
+          "y": -2.466503,
+          "projected": true,
+          "edge": "NE"
+        },
+        "walgreens": {
+          "on": false,
+          "x": 2.662181,
+          "y": -1.682129,
+          "projected": true,
+          "edge": "NE"
+        },
+        "walko-chiropractic-nutrition": {
+          "on": false,
+          "x": 2.974715,
+          "y": -2.106213,
+          "projected": true,
+          "edge": "NE"
+        },
+        "family-kung-fu-wellness": {
+          "on": false,
+          "x": 5.770584,
+          "y": -6.387652,
+          "projected": true,
+          "edge": "NE"
+        },
+        "route-28-auto-center": {
+          "on": false,
+          "x": 4.592138,
+          "y": -3.53855,
+          "projected": true,
+          "edge": "NE"
+        }
+      }
+    },
+    "woods-hole-zoom": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.589412,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.589412,
+          0.109091,
+          0.894118,
+          0.890909
+        ]
+      ],
+      "warped": true,
+      "pins": {
+        "syren-harbour-bar-restaurant": {
+          "on": true,
+          "x": 0.279212,
+          "y": 0.399166,
+          "projected": true
+        },
+        "coffee-obsession": {
+          "on": true,
+          "x": 0.356505,
+          "y": 0.52731,
+          "projected": true,
+          "projected_x": 0.35652,
+          "projected_y": 0.527288,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.1
+        },
+        "landfall-restaurant": {
+          "on": true,
+          "x": 0.300097,
+          "y": 0.574068,
+          "projected": true,
+          "projected_x": 0.300097,
+          "projected_y": 0.574077,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.0
+        },
+        "maison-villatte": {
+          "on": true,
+          "x": 0.368834,
+          "y": 0.637963,
+          "projected": true,
+          "projected_x": 0.368843,
+          "projected_y": 0.638064,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.3
+        },
+        "pie-in-the-sky-bakery-cafe": {
+          "on": true,
+          "x": 0.432171,
+          "y": 0.632782,
+          "projected": true,
+          "projected_x": 0.432258,
+          "projected_y": 0.632867,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.5
+        },
+        "quahog-republic-leeside-pub": {
+          "on": true,
+          "x": 0.364423,
+          "y": 0.665511,
+          "projected": true,
+          "projected_x": 0.364471,
+          "projected_y": 0.665571,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.3
+        },
+        "quicks-hole-taqueria": {
+          "on": true,
+          "x": 0.365866,
+          "y": 0.573454,
+          "projected": true,
+          "projected_x": 0.365974,
+          "projected_y": 0.573519,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.6
+        },
+        "shuckers": {
+          "on": true,
+          "x": 0.237743,
+          "y": 0.33847,
+          "projected": true
+        },
+        "the-captain-kidd": {
+          "on": true,
+          "x": 0.245796,
+          "y": 0.382756,
+          "projected": true
+        },
+        "under-the-sun": {
+          "on": true,
+          "x": 0.406777,
+          "y": 0.582244,
+          "projected": true,
+          "projected_x": 0.406838,
+          "projected_y": 0.582307,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.4
+        },
+        "water-street-kitchen": {
+          "on": true,
+          "x": 0.307834,
+          "y": 0.496301,
+          "projected": true,
+          "projected_x": 0.298879,
+          "projected_y": 0.48125,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 67.5
+        },
+        "woods-hole-handworks": {
+          "on": true,
+          "x": 0.254343,
+          "y": 0.461356,
+          "projected": true,
+          "projected_x": 0.264265,
+          "projected_y": 0.458118,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 51.7
+        },
+        "woods-hole-inn": {
+          "on": true,
+          "x": 0.388544,
+          "y": 0.578676,
+          "projected": true,
+          "projected_x": 0.388559,
+          "projected_y": 0.578767,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.3
+        },
+        "woods-hole-market-general-store": {
+          "on": true,
+          "x": 0.224656,
+          "y": 0.37621,
+          "projected": true,
+          "projected_x": 0.237518,
+          "projected_y": 0.371723,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 67.2
+        },
+        "woods-hole-wellbeing": {
+          "on": true,
+          "x": 0.395292,
+          "y": 0.553661,
+          "projected": true,
+          "projected_x": 0.395277,
+          "projected_y": 0.553779,
+          "snapped": true,
+          "drawn": true,
+          "snap_px": 0.4
+        },
+        "yes-yoga-with-chelsea": {
+          "on": true,
+          "x": 0.278493,
+          "y": 0.426745,
+          "projected": true
+        },
+        "angela-tymrak-rn-licac": {
+          "on": false,
+          "x": 2.737785,
+          "y": -2.036883,
+          "projected": true,
+          "edge": "NE"
+        },
+        "bellezza-salon-medspa": {
+          "on": false,
+          "x": 2.551829,
+          "y": -1.916438,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cafe-grounded": {
+          "on": false,
+          "x": 2.618009,
+          "y": -1.926225,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-cod-healthcare-urgent-care-falmouth": {
+          "on": false,
+          "x": 3.435341,
+          "y": -3.273957,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-cod-medispa-cape-cod-aesthetics": {
+          "on": false,
+          "x": 2.696269,
+          "y": -1.969918,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-island-cafe": {
+          "on": false,
+          "x": 2.754346,
+          "y": -2.804939,
+          "projected": true,
+          "edge": "NE"
+        },
+        "corner-cycle": {
+          "on": false,
+          "x": 2.348507,
+          "y": -2.291271,
+          "projected": true,
+          "edge": "NE"
+        },
+        "daniel-gracie-academy-falmouth": {
+          "on": false,
+          "x": 3.23643,
+          "y": -2.390098,
+          "projected": true,
+          "edge": "NE"
+        },
+        "devour-eatery": {
+          "on": false,
+          "x": 2.696269,
+          "y": -1.969918,
+          "projected": true,
+          "edge": "NE"
+        },
+        "euphoria-organic-hair-salon": {
+          "on": false,
+          "x": 2.639819,
+          "y": -1.923239,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-physical-therapy": {
+          "on": false,
+          "x": 2.386953,
+          "y": -2.400959,
+          "projected": true,
+          "edge": "NE"
+        },
+        "fitness-directions": {
+          "on": false,
+          "x": 3.203427,
+          "y": -2.044606,
+          "projected": true,
+          "edge": "NE"
+        },
+        "jones-dental-cape-cod": {
+          "on": false,
+          "x": 2.465607,
+          "y": -2.05881,
+          "projected": true,
+          "edge": "NE"
+        },
+        "main-street-barbershop": {
+          "on": false,
+          "x": 2.716662,
+          "y": -1.924302,
+          "projected": true,
+          "edge": "NE"
+        },
+        "mulcahy-family-chiropractic": {
+          "on": false,
+          "x": 3.044764,
+          "y": -2.047329,
+          "projected": true,
+          "edge": "NE"
+        },
+        "open-doors-yoga-studios-falmouth": {
+          "on": false,
+          "x": 3.34032,
+          "y": -2.561034,
+          "projected": true,
+          "edge": "NE"
+        },
+        "recovery-in-motion-cape-cod": {
+          "on": false,
+          "x": 3.119233,
+          "y": -2.176874,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rideaway-adventures": {
+          "on": false,
+          "x": 4.385409,
+          "y": -2.100529,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rocky-s-gym-fitness": {
+          "on": false,
+          "x": 5.193122,
+          "y": -4.104055,
+          "projected": true,
+          "edge": "NE"
+        },
+        "rooted-hot-yoga-falmouth": {
+          "on": false,
+          "x": 3.212826,
+          "y": -2.556128,
+          "projected": true,
+          "edge": "NE"
+        },
+        "sweat-studio-cape-cod": {
+          "on": false,
+          "x": 3.021401,
+          "y": -1.942144,
+          "projected": true,
+          "edge": "NE"
+        },
+        "tanorama-falmouth": {
+          "on": false,
+          "x": 2.708697,
+          "y": -1.921436,
+          "projected": true,
+          "edge": "NE"
+        },
+        "windfall-market": {
+          "on": false,
+          "x": 3.066708,
+          "y": -1.884102,
+          "projected": true,
+          "edge": "NE"
+        },
+        "anytime-fitness-falmouth": {
+          "on": false,
+          "x": 2.973713,
+          "y": -1.992893,
+          "projected": true,
+          "edge": "NE"
+        },
+        "bay-state-physical-therapy-falmouth": {
+          "on": false,
+          "x": 3.34032,
+          "y": -2.561034,
+          "projected": true,
+          "edge": "NE"
+        },
+        "belonging-to-each-other": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "bravman-langston-associates": {
+          "on": false,
+          "x": 2.614258,
+          "y": -1.926165,
+          "projected": true,
+          "edge": "NE"
+        },
+        "calleen-s-day-spa": {
+          "on": false,
+          "x": 3.419509,
+          "y": -3.32729,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-behavioral-health-center": {
+          "on": false,
+          "x": 2.798437,
+          "y": -2.821392,
+          "projected": true,
+          "edge": "NE"
+        },
+        "cape-edge-peptides": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "compass-therapies-monika-bang-campbell-licsw": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "cvs-pharmacy": {
+          "on": false,
+          "x": 3.268485,
+          "y": -2.636467,
+          "projected": true,
+          "edge": "NE"
+        },
+        "dasilva-farms": {
+          "on": false,
+          "x": 3.846244,
+          "y": -4.288854,
+          "projected": true,
+          "edge": "NE"
+        },
+        "enea-physical-therapy-wellness": {
+          "on": false,
+          "x": 3.310875,
+          "y": -2.527879,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-dental-associates": {
+          "on": false,
+          "x": 2.728602,
+          "y": -2.738142,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-farmers-market": {
+          "on": false,
+          "x": 3.089042,
+          "y": -1.684434,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-pilates": {
+          "on": false,
+          "x": 3.298066,
+          "y": -2.477097,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-public-library": {
+          "on": false,
+          "x": 2.636079,
+          "y": -1.997159,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-sports-center-health-club": {
+          "on": false,
+          "x": 2.171701,
+          "y": -2.423803,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-taekwondo": {
+          "on": false,
+          "x": 3.119233,
+          "y": -2.176874,
+          "projected": true,
+          "edge": "NE"
+        },
+        "falmouth-taxi": {
+          "on": false,
+          "x": 2.530369,
+          "y": -1.904347,
+          "projected": true,
+          "edge": "NE"
+        },
+        "friends-of-falmouth-dogs": {
+          "on": false,
+          "x": 2.206482,
+          "y": -6.417165,
+          "projected": true,
+          "edge": "NE"
+        },
+        "gallagher-family-chiropractic": {
+          "on": false,
+          "x": 2.362711,
+          "y": -2.33247,
+          "projected": true,
+          "edge": "NE"
+        },
+        "gosnold-counseling-center-falmouth": {
+          "on": false,
+          "x": 2.383464,
+          "y": -3.000848,
+          "projected": true,
+          "edge": "NE"
+        },
+        "headlines-salon-and-day-spa": {
+          "on": false,
+          "x": 2.550131,
+          "y": -1.965006,
+          "projected": true,
+          "edge": "NE"
+        },
+        "higher-ground-fitness-falmouth": {
+          "on": false,
+          "x": 3.158223,
+          "y": -2.410905,
+          "projected": true,
+          "edge": "NE"
+        },
+        "holiday-cycles-of-falmouth-heights": {
+          "on": false,
+          "x": 3.161933,
+          "y": -1.376043,
+          "projected": true,
+          "edge": "NE"
+        },
+        "holistic-massage-and-wellness-lisa-cotto-lmt": {
+          "on": false,
+          "x": 2.539623,
+          "y": -1.974232,
+          "projected": true,
+          "edge": "NE"
+        },
+        "lift-aerial-yoga-loft": {
+          "on": false,
+          "x": 5.598718,
+          "y": -8.395964,
+          "projected": true,
+          "edge": "NE"
+        },
+        "macdonald-chiropractic": {
+          "on": false,
+          "x": 2.788568,
+          "y": -2.317735,
+          "projected": true,
+          "edge": "NE"
+        },
+        "nara-margolin-acupuncture": {
+          "on": false,
+          "x": 3.130075,
+          "y": -1.964888,
+          "projected": true,
+          "edge": "NE"
+        },
+        "natalia-ribeiro-aesthetic": {
+          "on": false,
+          "x": 2.539623,
+          "y": -1.974232,
+          "projected": true,
+          "edge": "NE"
+        },
+        "peace-love-sup": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "pia-mezzacappa-l-ac": {
+          "on": false,
+          "x": 2.461344,
+          "y": -3.382003,
+          "projected": true,
+          "edge": "NE"
+        },
+        "pickle-jar-kitchen": {
+          "on": false,
+          "x": 2.431815,
+          "y": -2.058184,
+          "projected": true,
+          "edge": "NE"
+        },
+        "planet-fitness-falmouth": {
+          "on": false,
+          "x": 3.304491,
+          "y": -2.285642,
+          "projected": true,
+          "edge": "NE"
+        },
+        "refuge-fitness": {
+          "on": false,
+          "x": 2.708697,
+          "y": -1.921436,
+          "projected": true,
+          "edge": "NE"
+        },
+        "relax-renew-day-spa": {
+          "on": false,
+          "x": 1.754458,
+          "y": -6.391296,
+          "projected": true,
+          "edge": "NE"
+        },
+        "relaxing-therapeutic-massage": {
+          "on": false,
+          "x": 2.539623,
+          "y": -1.974232,
+          "projected": true,
+          "edge": "NE"
+        },
+        "root-to-rise": {
+          "on": false,
+          "reason": "no-coords"
+        },
+        "seven-stars-academy-of-martial-arts": {
+          "on": false,
+          "x": 3.190733,
+          "y": -2.432063,
+          "projected": true,
+          "edge": "NE"
+        },
+        "sl-sprays": {
+          "on": false,
+          "x": 3.20755,
+          "y": -2.116882,
+          "projected": true,
+          "edge": "NE"
+        },
+        "the-blended-berry-falmouth": {
+          "on": false,
+          "x": 3.206174,
+          "y": -2.446337,
+          "projected": true,
+          "edge": "NE"
+        },
+        "the-clam-man": {
+          "on": false,
+          "x": 2.781719,
+          "y": -2.018426,
+          "projected": true,
+          "edge": "NE"
+        },
+        "thumbtastic-of-cape-cod": {
+          "on": false,
+          "x": 3.504567,
+          "y": -2.566465,
+          "projected": true,
+          "edge": "NE"
+        },
+        "tjo-sports-falmouth": {
+          "on": false,
+          "x": 2.17168,
+          "y": -2.423837,
+          "projected": true,
+          "edge": "NE"
+        },
+        "uptownbody-cape-cod": {
+          "on": false,
+          "x": 2.45245,
+          "y": -2.965733,
+          "projected": true,
+          "edge": "NE"
+        },
+        "vital-nutrition": {
+          "on": false,
+          "x": 2.818177,
+          "y": -2.920699,
+          "projected": true,
+          "edge": "NE"
+        },
+        "walgreens": {
+          "on": false,
+          "x": 2.87935,
+          "y": -2.003164,
+          "projected": true,
+          "edge": "NE"
+        },
+        "walko-chiropractic-nutrition": {
+          "on": false,
+          "x": 3.244941,
+          "y": -2.499244,
+          "projected": true,
+          "edge": "NE"
+        },
+        "family-kung-fu-wellness": {
+          "on": false,
+          "x": 6.515456,
+          "y": -7.50753,
+          "projected": true,
+          "edge": "NE"
+        },
+        "route-28-auto-center": {
+          "on": false,
+          "x": 5.136949,
+          "y": -4.174744,
+          "projected": true,
+          "edge": "NE"
+        }
+      }
+    }
+  },
+  "units": "fractions of 17x11 trim"
+}
