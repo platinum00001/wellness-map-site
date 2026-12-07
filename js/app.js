@@ -518,7 +518,7 @@
     $("boardWrap").hidden = false;
     $("map").hidden = true;
     const { img } = boardEls();
-    const src = b.image + (b.image.includes("?") ? "&" : "?") + "v=20261205";
+    const src = b.image + (b.image.includes("?") ? "&" : "?") + "v=20261207";
     const needFit = fit !== false || img.getAttribute("src") !== src;
     if (img.getAttribute("src") !== src) {
       img.onload = () => { fitBoard(); };
@@ -753,9 +753,9 @@
 
   /* ---------- init ---------- */
   Promise.all([
-    fetch("data/config.json?v=20261206").then((r) => r.json()),
-    fetch("data/businesses.json?v=20261206").then((r) => r.json()),
-    fetch("data/pins.json?v=20261206").then((r) => r.json())
+    fetch("data/config.json?v=20261207").then((r) => r.json()),
+    fetch("data/businesses.json?v=20261207").then((r) => r.json()),
+    fetch("data/pins.json?v=20261207").then((r) => r.json())
   ]).then(([cfg, data, pins]) => {
     CONFIG = cfg;
     BUSINESSES = data.businesses;

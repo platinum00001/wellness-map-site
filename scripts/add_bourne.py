@@ -49,6 +49,9 @@ cache = {}
 for r in recs:
     if r["id"] in ids: r["id"] += "-bourne"
     u = r["website"]
+    if not u:
+        r["embeddable"] = ""
+        continue
     if u not in cache:
         cache[u] = prev_embed.get(u) or check_embed(u); time.sleep(0.15)
     r["embeddable"] = cache[u]

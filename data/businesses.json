@@ -1975,7 +1975,7 @@
       "subcategory": "Bike shop & rentals",
       "address": "139 Main St, Buzzards Bay, MA",
       "phone": "508-759-6559",
-      "website": "https://www.buzzardsbaybikes.com/",
+      "website": "",
       "offers": "Rentals at the Canal Trail start.",
       "hours": "",
       "specials": "",
@@ -1991,7 +1991,7 @@
       },
       "print_no": 1,
       "print_side": 1,
-      "embeddable": "unknown"
+      "embeddable": ""
     },
     {
       "id": "barlows-landing-beach",
@@ -2184,7 +2184,7 @@
       "ads": {},
       "print_no": 14,
       "print_side": 1,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "bridge-acupuncture-and-massage",
@@ -2207,7 +2207,7 @@
       "ads": {},
       "print_no": 52,
       "print_side": 2,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "brows-boutique-and-spa",
@@ -2279,7 +2279,7 @@
       "ads": {},
       "print_no": 10,
       "print_side": 1,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "buzzards-bay-judo-and-jujitsu",
@@ -2541,7 +2541,7 @@
       "ads": {},
       "print_no": 37,
       "print_side": 2,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "dion-physical-therapy",
@@ -2682,7 +2682,7 @@
       "ads": {},
       "print_no": 17,
       "print_side": 1,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "gosnold-behavioral-health-bourne",
@@ -2967,7 +2967,7 @@
       "ads": {},
       "print_no": 36,
       "print_side": 2,
-      "embeddable": "no"
+      "embeddable": ""
     },
     {
       "id": "physical-therapy-u",
