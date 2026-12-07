@@ -1,6 +1,6 @@
 {
-  "title": "Falmouth & Woods Hole Health & Wellness Map",
-  "tagline": "Click a place on the board \u2014 or search the list \u2014 to see what\u2019s there.",
+  "title": "Falmouth, Woods Hole & Bourne Health & Wellness Map",
+  "tagline": "Click a place on the board — or search the list — to see what’s there.",
   "categories": [
     {
       "id": "fitness",
@@ -66,6 +66,10 @@
     {
       "id": "Woods Hole",
       "label": "Woods Hole"
+    },
+    {
+      "id": "Bourne",
+      "label": "Bourne"
     }
   ],
   "slots": {
@@ -199,7 +203,7 @@
   "boards": [
     {
       "id": "falmouth-downtown",
-      "label": "Downtown \u00b7 Main Street",
+      "label": "Downtown · Main Street",
       "town": "Falmouth",
       "image": "maps/falmouth-downtown.jpg",
       "width": 1600,
@@ -356,6 +360,78 @@
         17,
         11
       ]
+    },
+    {
+      "id": "bourne-downtown",
+      "label": "Buzzards Bay · Main Street",
+      "town": "Bourne",
+      "image": "maps/bourne-downtown.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "geo": {
+        "west": -70.6385,
+        "south": 41.728,
+        "east": -70.5835,
+        "north": 41.762
+      },
+      "grid": {
+        "cols": 10,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.635,
+        "south": 41.728,
+        "east": -70.585,
+        "north": 41.762,
+        "cols": 10,
+        "rows": 8
+      },
+      "aspect": [
+        17,
+        11
+      ]
+    },
+    {
+      "id": "bourne-town",
+      "label": "The Canal, Bridges & Villages",
+      "town": "Bourne",
+      "image": "maps/bourne-town.jpg",
+      "width": 1600,
+      "height": 1035,
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "geo": {
+        "west": -70.735,
+        "south": 41.659,
+        "east": -70.43,
+        "north": 41.805
+      },
+      "grid": {
+        "cols": 10,
+        "rows": 8
+      },
+      "street": {
+        "west": -70.675,
+        "south": 41.645,
+        "east": -70.495,
+        "north": 41.815,
+        "cols": 12,
+        "rows": 12
+      },
+      "aspect": [
+        17,
+        11
+      ]
     }
   ],
   "greaterFalmouth": {
@@ -365,5 +441,13 @@
     "north": 41.635,
     "cols": 12,
     "rows": 10
+  },
+  "greaterBourne": {
+    "west": -70.675,
+    "south": 41.645,
+    "east": -70.495,
+    "north": 41.815,
+    "cols": 12,
+    "rows": 12
   }
 }

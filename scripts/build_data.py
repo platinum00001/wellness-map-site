@@ -736,6 +736,12 @@ add(name="Under the Sun", town="Woods Hole", category="shop",
     ads={"woods-hole": "R4", "woods-hole-zoom": "R4"},
     notes_public="No website was verified in the source list.")
 
+
+# ===== BOURNE (print source of truth: /workspace/wellness-map/bourne/bourne_data.py) =====
+import sys; sys.path.insert(0, str(Path(__file__).parent))
+from bourne_records import bourne_records
+BIZ.extend(bourne_records())
+
 # ---------------------------------------------------------------------------
 # Geocode missing addresses via Nominatim (no invented coordinates)
 # ---------------------------------------------------------------------------
@@ -838,7 +844,7 @@ for b in BIZ:
     ids[b["id"]] = True
 
 # Sort: town, featured, name
-town_order = {"Woods Hole": 0, "Falmouth": 1, "Mashpee": 2}
+town_order = {"Woods Hole": 0, "Falmouth": 1, "Mashpee": 2, "Bourne": 3}
 BIZ.sort(key=lambda b: (town_order.get(b["town"], 9), 0 if b["featured"] else 1, b["name"].lower()))
 
 OUT.parent.mkdir(parents=True, exist_ok=True)

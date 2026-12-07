@@ -1,4 +1,4 @@
-/* Falmouth & Woods Hole Health & Wellness Map — static front end */
+/* Falmouth, Woods Hole & Bourne Health & Wellness Map — static front end */
 (function () {
   "use strict";
 
@@ -45,7 +45,12 @@
   }
   function boardForTown(t) {
     if (t === "Woods Hole") return "woods-hole-zoom";
+    if (t === "Bourne") return "bourne-downtown";
     return "falmouth-downtown";
+  }
+  // street-grid fallback for places off the current board: each town family has its own grid
+  function townGrid(biz) {
+    return biz && biz.town === "Bourne" ? CONFIG.greaterBourne : CONFIG.greaterFalmouth;
   }
   function pinRec(biz, b) {
     const rec = PINS && PINS.boards && PINS.boards[b.id] && PINS.boards[b.id].pins
@@ -88,7 +93,7 @@
       const b = board();
       const c = boardGridFor(biz, b);
       if (c) return { code: c, label: b.label, on: true };
-      const sc = streetGridFor(biz.lat, biz.lon, CONFIG.greaterFalmouth)
+      const sc = streetGridFor(biz.lat, biz.lon, townGrid(biz))
         || streetGridFor(biz.lat, biz.lon, b.street);
       if (sc) return { code: sc, label: "Off this board · street grid", on: false };
       if (biz.ads && biz.ads[b.id]) return { code: "—", label: "Off this board · ad", on: false, ad: true };
@@ -96,7 +101,7 @@
     }
     const b = board();
     const c = streetGridFor(biz.lat, biz.lon, b.street)
-      || streetGridFor(biz.lat, biz.lon, CONFIG.greaterFalmouth);
+      || streetGridFor(biz.lat, biz.lon, townGrid(biz));
     if (c) return { code: c, label: "Street grid", on: true };
     return { code: "—", label: "No map pin", on: false };
   }
@@ -205,6 +210,7 @@
     const sameTown = CONFIG.boards.filter((b) => b.town === biz.town && onThisBoard(biz, b));
     const home = sameTown.find((b) => b.id === "woods-hole-zoom")
       || sameTown.find((b) => b.id === "falmouth-downtown")
+      || sameTown.find((b) => b.id === "bourne-downtown")
       || sameTown[0]
       || CONFIG.boards.find((b) => biz.ads && biz.ads[b.id])
       || CONFIG.boards.find((b) => b.town === biz.town);
@@ -217,7 +223,7 @@
       return true;
     }
     if (biz.lat != null) {
-      if (town !== "all" && (biz.town === "Falmouth" || biz.town === "Woods Hole")) town = biz.town;
+      if (town !== "all" && (biz.town === "Falmouth" || biz.town === "Woods Hole" || biz.town === "Bourne")) town = biz.town;
       boardId = boardForTown(town === "all" ? "Falmouth" : town);
       mode = "street";
       syncToggles();
@@ -277,7 +283,7 @@
     }
 
     $("sheetBody").innerHTML = `
-      <p class="kicker" style="color:${c.color}">${esc(c.label)}${biz.subcategory ? " · " + esc(biz.subcategory) : ""} · ${esc(biz.town)}</p>
+      <p class="kicker" style="color:${c.color}">${esc(c.label)}${biz.subcategory ? " · " + esc(biz.subcategory) : ""} · ${esc(biz.town)}${biz.print_no ? " · Print map no. " + esc(biz.print_no) : ""}</p>
       <h2 id="sheetTitle">${esc(biz.name)}</h2>
       <span class="grid-badge">${esc(g.code)}</span>
       <span style="font-size:.8rem;color:var(--muted)">${esc(g.label)}</span>
@@ -634,7 +640,7 @@
       }
     } else if (biz.lat != null && map) {
       const b = board();
-      const g = streetGridFor(biz.lat, biz.lon, b.street) ? b.street : CONFIG.greaterFalmouth;
+      const g = streetGridFor(biz.lat, biz.lon, b.street) ? b.street : townGrid(biz);
       const fx = (biz.lon - g.west) / (g.east - g.west);
       const fy = (g.north - biz.lat) / (g.north - g.south);
       if (fx < 0 || fx > 1 || fy < 0 || fy > 1) return;
@@ -747,14 +753,23 @@
 
   /* ---------- init ---------- */
   Promise.all([
-    fetch("data/config.json?v=20261205").then((r) => r.json()),
-    fetch("data/businesses.json?v=20261205").then((r) => r.json()),
-    fetch("data/pins.json?v=20261205").then((r) => r.json())
+    fetch("data/config.json?v=20261206").then((r) => r.json()),
+    fetch("data/businesses.json?v=20261206").then((r) => r.json()),
+    fetch("data/pins.json?v=20261206").then((r) => r.json())
   ]).then(([cfg, data, pins]) => {
     CONFIG = cfg;
     BUSINESSES = data.businesses;
     PINS = pins;
     CAT = Object.fromEntries(cfg.categories.map((c) => [c.id, c]));
+    // deep links from the printed QR codes: ?town=bourne&cat=fitness (cat may be a comma list)
+    const params = new URLSearchParams(location.search);
+    const TOWNS = { "falmouth": "Falmouth", "woods-hole": "Woods Hole", "woodshole": "Woods Hole", "woods hole": "Woods Hole", "bourne": "Bourne", "all": "all" };
+    const tp = (params.get("town") || "").trim().toLowerCase();
+    if (TOWNS[tp]) {
+      town = TOWNS[tp];
+      boardId = boardForTown(town === "all" ? "Falmouth" : town);
+    }
+    (params.get("cat") || "").toLowerCase().split(",").map((x) => x.trim()).filter((x) => CAT[x]).forEach((x) => activeCats.add(x));
     bind();
     renderChips();
     syncToggles();
@@ -766,6 +781,10 @@
       if (biz) {
         if (biz.town && biz.town !== "Mashpee") town = biz.town;
         if (biz.town === "Woods Hole") boardId = "woods-hole-zoom";
+        if (biz.town === "Bourne") {
+          const hb = CONFIG.boards.find((b) => b.town === "Bourne" && onThisBoard(biz, b));
+          boardId = hb ? hb.id : "bourne-downtown";
+        }
         syncToggles();
         renderList();
         showMap(true);

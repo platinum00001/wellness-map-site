@@ -2520,6 +2520,819 @@
           "edge": "NE"
         }
       }
+    },
+    "bourne-downtown": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.112941,
+          0.118182,
+          0.391176,
+          0.238182
+        ],
+        [
+          0.112941,
+          0.407273,
+          0.255882,
+          0.821818
+        ],
+        [
+          0.112941,
+          0.833636,
+          0.255882,
+          0.88
+        ],
+        [
+          0.594118,
+          0.663636,
+          0.887059,
+          0.88
+        ],
+        [
+          0.391176,
+          0.72,
+          0.583529,
+          0.88
+        ],
+        [
+          0.726471,
+          0.12,
+          0.887059,
+          0.270909
+        ]
+      ],
+      "warped": true,
+      "pins": {
+        "buzzards-bay-bikes": {
+          "on": true,
+          "x": 0.474092,
+          "y": 0.43617,
+          "drawn": true,
+          "print_no": 1,
+          "anchor_x": 0.474092,
+          "anchor_y": 0.43617
+        },
+        "brows-boutique-and-spa": {
+          "on": true,
+          "x": 0.359969,
+          "y": 0.453282,
+          "drawn": true,
+          "print_no": 2,
+          "anchor_x": 0.366965,
+          "anchor_y": 0.464952
+        },
+        "mahoneys-on-main": {
+          "on": true,
+          "x": 0.371999,
+          "y": 0.489303,
+          "drawn": true,
+          "print_no": 3,
+          "anchor_x": 0.375041,
+          "anchor_y": 0.474104
+        },
+        "physical-therapy-u": {
+          "on": true,
+          "x": 0.397815,
+          "y": 0.492197,
+          "drawn": true,
+          "print_no": 4,
+          "anchor_x": 0.395533,
+          "anchor_y": 0.476684
+        },
+        "undergroundd-fitness": {
+          "on": true,
+          "x": 0.415187,
+          "y": 0.495769,
+          "drawn": true,
+          "print_no": 5,
+          "anchor_x": 0.415187,
+          "anchor_y": 0.495769
+        },
+        "uncle-jons-coffees": {
+          "on": true,
+          "x": 0.426104,
+          "y": 0.498976,
+          "drawn": true,
+          "print_no": 6,
+          "anchor_x": 0.41561,
+          "anchor_y": 0.48147
+        },
+        "buzzards-bay-judo-and-jujitsu": {
+          "on": true,
+          "x": 0.456562,
+          "y": 0.383245,
+          "drawn": true,
+          "print_no": 7,
+          "anchor_x": 0.456562,
+          "anchor_y": 0.383245
+        },
+        "studio-721": {
+          "on": true,
+          "x": 0.524256,
+          "y": 0.382322,
+          "drawn": true,
+          "print_no": 8,
+          "anchor_x": 0.524256,
+          "anchor_y": 0.382322
+        },
+        "hair-today-plus": {
+          "on": true,
+          "x": 0.597492,
+          "y": 0.326273,
+          "drawn": true,
+          "print_no": 9,
+          "anchor_x": 0.597492,
+          "anchor_y": 0.326273
+        },
+        "buzzards-bay-chiropractic": {
+          "on": true,
+          "x": 0.609199,
+          "y": 0.327573,
+          "drawn": true,
+          "print_no": 10,
+          "anchor_x": 0.599365,
+          "anchor_y": 0.322871
+        },
+        "canal-cruisers-bicycles": {
+          "on": true,
+          "x": 0.594043,
+          "y": 0.307099,
+          "drawn": true,
+          "print_no": 11,
+          "anchor_x": 0.594043,
+          "anchor_y": 0.307099
+        },
+        "bourne-recreation-dept": {
+          "on": true,
+          "x": 0.616125,
+          "y": 0.288804,
+          "drawn": true,
+          "print_no": 12,
+          "anchor_x": 0.616125,
+          "anchor_y": 0.288804
+        },
+        "bourne-council-on-aging": {
+          "on": true,
+          "x": 0.630559,
+          "y": 0.297677,
+          "drawn": true,
+          "print_no": 13,
+          "anchor_x": 0.620724,
+          "anchor_y": 0.292976
+        },
+        "bourne-taekwondo": {
+          "on": true,
+          "x": 0.604401,
+          "y": 0.296049,
+          "drawn": true,
+          "print_no": 14,
+          "anchor_x": 0.611953,
+          "anchor_y": 0.285238
+        },
+        "skin-aesthetics": {
+          "on": true,
+          "x": 0.664281,
+          "y": 0.300196,
+          "drawn": true,
+          "print_no": 15,
+          "anchor_x": 0.664281,
+          "anchor_y": 0.300196
+        },
+        "essential-tranquility": {
+          "on": true,
+          "x": 0.66483,
+          "y": 0.319048,
+          "drawn": true,
+          "print_no": 16,
+          "anchor_x": 0.662547,
+          "anchor_y": 0.303535
+        },
+        "go-harder-nutrition": {
+          "on": true,
+          "x": 0.653394,
+          "y": 0.298827,
+          "drawn": true,
+          "print_no": 17,
+          "anchor_x": 0.660946,
+          "anchor_y": 0.288015
+        },
+        "dion-physical-therapy": {
+          "on": true,
+          "x": 0.657038,
+          "y": 0.262024,
+          "drawn": true,
+          "print_no": 18,
+          "anchor_x": 0.657038,
+          "anchor_y": 0.262024
+        },
+        "the-blended-berry": {
+          "on": true,
+          "x": 0.675381,
+          "y": 0.277841,
+          "drawn": true,
+          "print_no": 19,
+          "anchor_x": 0.665547,
+          "anchor_y": 0.27314
+        },
+        "canal-region-farmers-market": {
+          "on": true,
+          "x": 0.557947,
+          "y": 0.508486,
+          "drawn": true,
+          "print_no": 20,
+          "anchor_x": 0.550952,
+          "anchor_y": 0.496815
+        },
+        "cape-cod-canal-bike-path": {
+          "on": true,
+          "x": 0.584374,
+          "y": 0.562018,
+          "drawn": true,
+          "print_no": 21,
+          "anchor_x": 0.586656,
+          "anchor_y": 0.577531
+        },
+        "jonathan-bourne-public-library": {
+          "on": true,
+          "x": 0.692754,
+          "y": 0.541843,
+          "drawn": true,
+          "print_no": 22,
+          "anchor_x": 0.692754,
+          "anchor_y": 0.541843
+        },
+        "museums-at-aptucxet": {
+          "on": true,
+          "x": 0.621018,
+          "y": 0.591862,
+          "drawn": true,
+          "print_no": 23,
+          "anchor_x": 0.611184,
+          "anchor_y": 0.58716
+        },
+        "body-wise-fitness": {
+          "on": true,
+          "x": 0.694469,
+          "y": 0.590437,
+          "drawn": true,
+          "print_no": 24,
+          "anchor_x": 0.694469,
+          "anchor_y": 0.590437
+        },
+        "electric-avenue-beach": {
+          "on": true,
+          "x": 0.32695,
+          "y": 0.327157,
+          "drawn": true,
+          "print_no": 25,
+          "anchor_x": 0.32695,
+          "anchor_y": 0.327157
+        },
+        "gray-gables-beach": {
+          "on": true,
+          "x": 0.343941,
+          "y": 0.777783,
+          "drawn": true,
+          "print_no": 26,
+          "anchor_x": 0.343941,
+          "anchor_y": 0.777783
+        },
+        "bay-state-physical-therapy": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "care-esthetics-cape-and-coast": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "rma-fitness-center": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "lobster-trap": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "monument-beach-bourne": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-pilates": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "within-wellness-massage": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "celeste-rituals": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-kayak": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "peter-b-markert-dc": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "corner-cafe": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "barlows-landing-beach": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "hen-cove-beach": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "gosnold-behavioral-health-bourne": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "upper-cape-crossfit": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "local-grounds-coffee-house": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bootstrap-farm-club": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cataumet-arts-center": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "chart-room": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bay-end-farm": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "herring-run-recreation-area": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "butterflies-of-cape-cod": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "sandwich-farmers-market-at-the-sagamore": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "dynamic-training": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "salon-evolution": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bridge-acupuncture-and-massage": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "tropic-tans": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "sagamore-beach-bourne": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "gallo-ice-arena": {
+          "on": false,
+          "reason": "other-side"
+        }
+      }
+    },
+    "bourne-town": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.112941,
+          0.118182,
+          0.367647,
+          0.240909
+        ],
+        [
+          0.112941,
+          0.289091,
+          0.271765,
+          0.814545
+        ],
+        [
+          0.112941,
+          0.827273,
+          0.271765,
+          0.88
+        ],
+        [
+          0.720588,
+          0.404545,
+          0.887059,
+          0.634545
+        ],
+        [
+          0.720588,
+          0.659091,
+          0.887059,
+          0.88
+        ],
+        [
+          0.516471,
+          0.470909,
+          0.708824,
+          0.774545
+        ]
+      ],
+      "warped": false,
+      "pins": {
+        "buzzards-bay-bikes": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "brows-boutique-and-spa": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mahoneys-on-main": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "physical-therapy-u": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "undergroundd-fitness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "uncle-jons-coffees": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "buzzards-bay-judo-and-jujitsu": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "studio-721": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "hair-today-plus": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "buzzards-bay-chiropractic": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "canal-cruisers-bicycles": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bourne-recreation-dept": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bourne-council-on-aging": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bourne-taekwondo": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "skin-aesthetics": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "essential-tranquility": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "go-harder-nutrition": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "dion-physical-therapy": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "the-blended-berry": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "canal-region-farmers-market": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-canal-bike-path": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "jonathan-bourne-public-library": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "museums-at-aptucxet": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "body-wise-fitness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "electric-avenue-beach": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "gray-gables-beach": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bay-state-physical-therapy": {
+          "on": true,
+          "x": 0.479678,
+          "y": 0.513546,
+          "drawn": true,
+          "print_no": 27,
+          "anchor_x": 0.479678,
+          "anchor_y": 0.513546
+        },
+        "care-esthetics-cape-and-coast": {
+          "on": true,
+          "x": 0.470719,
+          "y": 0.516201,
+          "drawn": true,
+          "print_no": 28,
+          "anchor_x": 0.47915,
+          "anchor_y": 0.513237
+        },
+        "rma-fitness-center": {
+          "on": true,
+          "x": 0.481796,
+          "y": 0.474747,
+          "drawn": true,
+          "print_no": 29,
+          "anchor_x": 0.481796,
+          "anchor_y": 0.474747
+        },
+        "lobster-trap": {
+          "on": true,
+          "x": 0.406685,
+          "y": 0.513828,
+          "drawn": true,
+          "print_no": 30,
+          "anchor_x": 0.406685,
+          "anchor_y": 0.513828
+        },
+        "monument-beach-bourne": {
+          "on": true,
+          "x": 0.404908,
+          "y": 0.586528,
+          "drawn": true,
+          "print_no": 31,
+          "anchor_x": 0.404908,
+          "anchor_y": 0.586528
+        },
+        "cape-cod-pilates": {
+          "on": true,
+          "x": 0.475529,
+          "y": 0.688126,
+          "drawn": true,
+          "print_no": 32,
+          "anchor_x": 0.475529,
+          "anchor_y": 0.688126
+        },
+        "within-wellness-massage": {
+          "on": true,
+          "x": 0.466599,
+          "y": 0.686855,
+          "drawn": true,
+          "print_no": 33,
+          "anchor_x": 0.47503,
+          "anchor_y": 0.683891
+        },
+        "celeste-rituals": {
+          "on": true,
+          "x": 0.473017,
+          "y": 0.67199,
+          "drawn": true,
+          "print_no": 34,
+          "anchor_x": 0.474934,
+          "anchor_y": 0.685021
+        },
+        "cape-cod-kayak": {
+          "on": true,
+          "x": 0.470056,
+          "y": 0.725492,
+          "drawn": true,
+          "print_no": 35,
+          "anchor_x": 0.470056,
+          "anchor_y": 0.725492
+        },
+        "peter-b-markert-dc": {
+          "on": true,
+          "x": 0.441004,
+          "y": 0.724625,
+          "drawn": true,
+          "print_no": 36,
+          "anchor_x": 0.441004,
+          "anchor_y": 0.724625
+        },
+        "corner-cafe": {
+          "on": true,
+          "x": 0.393502,
+          "y": 0.707237,
+          "drawn": true,
+          "print_no": 37,
+          "anchor_x": 0.393502,
+          "anchor_y": 0.707237
+        },
+        "barlows-landing-beach": {
+          "on": true,
+          "x": 0.379013,
+          "y": 0.718209,
+          "drawn": true,
+          "print_no": 38,
+          "anchor_x": 0.379013,
+          "anchor_y": 0.718209
+        },
+        "hen-cove-beach": {
+          "on": true,
+          "x": 0.388392,
+          "y": 0.7418,
+          "drawn": true,
+          "print_no": 39,
+          "anchor_x": 0.388392,
+          "anchor_y": 0.7418
+        },
+        "gosnold-behavioral-health-bourne": {
+          "on": true,
+          "x": 0.443994,
+          "y": 0.742946,
+          "drawn": true,
+          "print_no": 40,
+          "anchor_x": 0.443994,
+          "anchor_y": 0.742946
+        },
+        "upper-cape-crossfit": {
+          "on": true,
+          "x": 0.442296,
+          "y": 0.837773,
+          "drawn": true,
+          "print_no": 41,
+          "anchor_x": 0.442296,
+          "anchor_y": 0.837773
+        },
+        "local-grounds-coffee-house": {
+          "on": true,
+          "x": 0.423468,
+          "y": 0.878093,
+          "drawn": true,
+          "print_no": 42,
+          "anchor_x": 0.423468,
+          "anchor_y": 0.878093
+        },
+        "bootstrap-farm-club": {
+          "on": true,
+          "x": 0.423611,
+          "y": 0.859249,
+          "drawn": true,
+          "print_no": 43,
+          "anchor_x": 0.423611,
+          "anchor_y": 0.859249
+        },
+        "cataumet-arts-center": {
+          "on": true,
+          "x": 0.409466,
+          "y": 0.851151,
+          "drawn": true,
+          "print_no": 44,
+          "anchor_x": 0.409466,
+          "anchor_y": 0.851151
+        },
+        "chart-room": {
+          "on": true,
+          "x": 0.403934,
+          "y": 0.794457,
+          "drawn": true,
+          "print_no": 45,
+          "anchor_x": 0.403934,
+          "anchor_y": 0.794457
+        },
+        "bay-end-farm": {
+          "on": true,
+          "x": 0.453513,
+          "y": 0.299428,
+          "drawn": true,
+          "print_no": 46,
+          "anchor_x": 0.453513,
+          "anchor_y": 0.299428
+        },
+        "herring-run-recreation-area": {
+          "on": true,
+          "x": 0.544218,
+          "y": 0.27168,
+          "drawn": true,
+          "print_no": 47,
+          "anchor_x": 0.544218,
+          "anchor_y": 0.27168
+        },
+        "butterflies-of-cape-cod": {
+          "on": true,
+          "x": 0.534665,
+          "y": 0.269913,
+          "drawn": true,
+          "print_no": 48,
+          "anchor_x": 0.541008,
+          "anchor_y": 0.260832
+        },
+        "sandwich-farmers-market-at-the-sagamore": {
+          "on": true,
+          "x": 0.637504,
+          "y": 0.295145,
+          "drawn": true,
+          "print_no": 49,
+          "anchor_x": 0.637504,
+          "anchor_y": 0.295145
+        },
+        "dynamic-training": {
+          "on": true,
+          "x": 0.58754,
+          "y": 0.169067,
+          "drawn": true,
+          "print_no": 50,
+          "anchor_x": 0.58754,
+          "anchor_y": 0.169067
+        },
+        "salon-evolution": {
+          "on": true,
+          "x": 0.588947,
+          "y": 0.182838,
+          "drawn": true,
+          "print_no": 51,
+          "anchor_x": 0.58703,
+          "anchor_y": 0.169807
+        },
+        "bridge-acupuncture-and-massage": {
+          "on": true,
+          "x": 0.585593,
+          "y": 0.153851,
+          "drawn": true,
+          "print_no": 52,
+          "anchor_x": 0.587511,
+          "anchor_y": 0.166882
+        },
+        "tropic-tans": {
+          "on": true,
+          "x": 0.583106,
+          "y": 0.123908,
+          "drawn": true,
+          "print_no": 53,
+          "anchor_x": 0.583106,
+          "anchor_y": 0.123908
+        },
+        "sagamore-beach-bourne": {
+          "on": true,
+          "x": 0.647685,
+          "y": 0.163157,
+          "drawn": true,
+          "print_no": 54,
+          "anchor_x": 0.647685,
+          "anchor_y": 0.163157
+        },
+        "gallo-ice-arena": {
+          "on": true,
+          "x": 0.503433,
+          "y": 0.416169,
+          "drawn": true,
+          "print_no": 55,
+          "anchor_x": 0.495172,
+          "anchor_y": 0.41222
+        }
+      }
     }
   },
   "units": "fractions of 17x11 trim"
