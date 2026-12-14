@@ -1,4 +1,4 @@
-/* Falmouth, Woods Hole & Bourne Health & Wellness Map — static front end */
+/* Falmouth, Woods Hole, Bourne & Mashpee Health & Wellness Map — static front end */
 (function () {
   "use strict";
 
@@ -46,11 +46,14 @@
   function boardForTown(t) {
     if (t === "Woods Hole") return "woods-hole-zoom";
     if (t === "Bourne") return "bourne-downtown";
+    if (t === "Mashpee") return "mashpee-commons";
     return "falmouth-downtown";
   }
   // street-grid fallback for places off the current board: each town family has its own grid
   function townGrid(biz) {
-    return biz && biz.town === "Bourne" ? CONFIG.greaterBourne : CONFIG.greaterFalmouth;
+    if (biz && biz.town === "Bourne") return CONFIG.greaterBourne;
+    if (biz && biz.town === "Mashpee" && CONFIG.greaterMashpee) return CONFIG.greaterMashpee;
+    return CONFIG.greaterFalmouth;
   }
   function pinRec(biz, b) {
     const rec = PINS && PINS.boards && PINS.boards[b.id] && PINS.boards[b.id].pins
@@ -211,6 +214,7 @@
     const home = sameTown.find((b) => b.id === "woods-hole-zoom")
       || sameTown.find((b) => b.id === "falmouth-downtown")
       || sameTown.find((b) => b.id === "bourne-downtown")
+      || sameTown.find((b) => b.id === "mashpee-commons")
       || sameTown[0]
       || CONFIG.boards.find((b) => biz.ads && biz.ads[b.id])
       || CONFIG.boards.find((b) => b.town === biz.town);
@@ -223,7 +227,7 @@
       return true;
     }
     if (biz.lat != null) {
-      if (town !== "all" && (biz.town === "Falmouth" || biz.town === "Woods Hole" || biz.town === "Bourne")) town = biz.town;
+      if (town !== "all" && (biz.town === "Falmouth" || biz.town === "Woods Hole" || biz.town === "Bourne" || biz.town === "Mashpee")) town = biz.town;
       boardId = boardForTown(town === "all" ? "Falmouth" : town);
       mode = "street";
       syncToggles();
@@ -518,7 +522,7 @@
     $("boardWrap").hidden = false;
     $("map").hidden = true;
     const { img } = boardEls();
-    const src = b.image + (b.image.includes("?") ? "&" : "?") + "v=20261207";
+    const src = b.image + (b.image.includes("?") ? "&" : "?") + "v=20261214";
     const needFit = fit !== false || img.getAttribute("src") !== src;
     if (img.getAttribute("src") !== src) {
       img.onload = () => { fitBoard(); };
@@ -753,9 +757,9 @@
 
   /* ---------- init ---------- */
   Promise.all([
-    fetch("data/config.json?v=20261207").then((r) => r.json()),
-    fetch("data/businesses.json?v=20261207").then((r) => r.json()),
-    fetch("data/pins.json?v=20261207").then((r) => r.json())
+    fetch("data/config.json?v=20261214").then((r) => r.json()),
+    fetch("data/businesses.json?v=20261214").then((r) => r.json()),
+    fetch("data/pins.json?v=20261214").then((r) => r.json())
   ]).then(([cfg, data, pins]) => {
     CONFIG = cfg;
     BUSINESSES = data.businesses;
@@ -763,7 +767,7 @@
     CAT = Object.fromEntries(cfg.categories.map((c) => [c.id, c]));
     // deep links from the printed QR codes: ?town=bourne&cat=fitness (cat may be a comma list)
     const params = new URLSearchParams(location.search);
-    const TOWNS = { "falmouth": "Falmouth", "woods-hole": "Woods Hole", "woodshole": "Woods Hole", "woods hole": "Woods Hole", "bourne": "Bourne", "all": "all" };
+    const TOWNS = { "falmouth": "Falmouth", "woods-hole": "Woods Hole", "woodshole": "Woods Hole", "woods hole": "Woods Hole", "bourne": "Bourne", "mashpee": "Mashpee", "all": "all" };
     const tp = (params.get("town") || "").trim().toLowerCase();
     if (TOWNS[tp]) {
       town = TOWNS[tp];
@@ -779,11 +783,15 @@
     if (boot) {
       const biz = BUSINESSES.find((b) => b.id === boot);
       if (biz) {
-        if (biz.town && biz.town !== "Mashpee") town = biz.town;
+        if (biz.town) town = biz.town;
         if (biz.town === "Woods Hole") boardId = "woods-hole-zoom";
         if (biz.town === "Bourne") {
           const hb = CONFIG.boards.find((b) => b.town === "Bourne" && onThisBoard(biz, b));
           boardId = hb ? hb.id : "bourne-downtown";
+        }
+        if (biz.town === "Mashpee") {
+          const mb = CONFIG.boards.find((b) => b.town === "Mashpee" && onThisBoard(biz, b));
+          boardId = mb ? mb.id : "mashpee-commons";
         }
         syncToggles();
         renderList();

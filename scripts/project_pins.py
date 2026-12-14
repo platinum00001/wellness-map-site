@@ -447,11 +447,11 @@ def main():
         board_entry["pins"] = pins
         out["boards"][bid] = board_entry
 
-    # Bourne boards are locked to drawn pin positions by scripts/add_bourne.py — keep them
+    # Bourne and Mashpee boards are locked to drawn pin positions by scripts/add_bourne.py / add_mashpee.py — keep them
     try:
         prev = json.loads((SITE / "data/pins.json").read_text())
         for k, v in prev.get("boards", {}).items():
-            if k.startswith("bourne-") and k not in out["boards"]:
+            if k.startswith(("bourne-", "mashpee-")) and k not in out["boards"]:
                 out["boards"][k] = v
     except Exception as e:
         print("could not carry Bourne boards:", e)

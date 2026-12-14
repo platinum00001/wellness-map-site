@@ -3333,6 +3333,858 @@
           "anchor_y": 0.41222
         }
       }
+    },
+    "mashpee-commons": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.112941,
+          0.127273,
+          0.391176,
+          0.245455
+        ],
+        [
+          0.112941,
+          0.529091,
+          0.367647,
+          0.88
+        ],
+        [
+          0.112941,
+          0.261818,
+          0.297059,
+          0.329091
+        ],
+        [
+          0.638235,
+          0.659091,
+          0.887059,
+          0.88
+        ],
+        [
+          0.708824,
+          0.459091,
+          0.887059,
+          0.631818
+        ],
+        [
+          0.708824,
+          0.227273,
+          0.887059,
+          0.431818
+        ]
+      ],
+      "warped": true,
+      "pins": {
+        "pura-salt-cave-and-spa": {
+          "on": true,
+          "x": 0.515935,
+          "y": 0.526342,
+          "drawn": true,
+          "print_no": 1,
+          "anchor_x": 0.515935,
+          "anchor_y": 0.526342
+        },
+        "b-spoke-cape-house": {
+          "on": true,
+          "x": 0.498458,
+          "y": 0.461044,
+          "drawn": true,
+          "print_no": 2,
+          "anchor_x": 0.498458,
+          "anchor_y": 0.461044
+        },
+        "b-spoke-guest-house": {
+          "on": true,
+          "x": 0.547602,
+          "y": 0.457537,
+          "drawn": true,
+          "print_no": 3,
+          "anchor_x": 0.547602,
+          "anchor_y": 0.457537
+        },
+        "btone-fitness": {
+          "on": true,
+          "x": 0.503439,
+          "y": 0.392161,
+          "drawn": true,
+          "print_no": 4,
+          "anchor_x": 0.503439,
+          "anchor_y": 0.392161
+        },
+        "universal-power-yoga": {
+          "on": true,
+          "x": 0.50099,
+          "y": 0.406956,
+          "drawn": true,
+          "print_no": 5,
+          "anchor_x": 0.494554,
+          "anchor_y": 0.396219
+        },
+        "sea-salt-luxury-spa-studio": {
+          "on": true,
+          "x": 0.546847,
+          "y": 0.501403,
+          "drawn": true,
+          "print_no": 6,
+          "anchor_x": 0.546847,
+          "anchor_y": 0.501403
+        },
+        "beyond-beauty": {
+          "on": true,
+          "x": 0.525814,
+          "y": 0.373405,
+          "drawn": true,
+          "print_no": 7,
+          "anchor_x": 0.525814,
+          "anchor_y": 0.373405
+        },
+        "cape-cod-nail-co": {
+          "on": true,
+          "x": 0.510239,
+          "y": 0.560188,
+          "drawn": true,
+          "print_no": 8,
+          "anchor_x": 0.510239,
+          "anchor_y": 0.560188
+        },
+        "illusions-hair-salon": {
+          "on": true,
+          "x": 0.472422,
+          "y": 0.53021,
+          "drawn": true,
+          "print_no": 9,
+          "anchor_x": 0.472422,
+          "anchor_y": 0.53021
+        },
+        "cape-glow-house": {
+          "on": true,
+          "x": 0.489642,
+          "y": 0.541537,
+          "drawn": true,
+          "print_no": 10,
+          "anchor_x": 0.480595,
+          "anchor_y": 0.537212
+        },
+        "eyebrow-threading-spa": {
+          "on": true,
+          "x": 0.533315,
+          "y": 0.490251,
+          "drawn": true,
+          "print_no": 11,
+          "anchor_x": 0.533315,
+          "anchor_y": 0.490251
+        },
+        "gfacemd": {
+          "on": true,
+          "x": 0.46356,
+          "y": 0.575615,
+          "drawn": true,
+          "print_no": 12,
+          "anchor_x": 0.46356,
+          "anchor_y": 0.575615
+        },
+        "artworx-beauty": {
+          "on": true,
+          "x": 0.511695,
+          "y": 0.472004,
+          "drawn": true,
+          "print_no": 13,
+          "anchor_x": 0.511695,
+          "anchor_y": 0.472004
+        },
+        "quiet-moments": {
+          "on": true,
+          "x": 0.491999,
+          "y": 0.559108,
+          "drawn": true,
+          "print_no": 14,
+          "anchor_x": 0.489899,
+          "anchor_y": 0.544836
+        },
+        "hometown-juice-and-co": {
+          "on": true,
+          "x": 0.537242,
+          "y": 0.509988,
+          "drawn": true,
+          "print_no": 15,
+          "anchor_x": 0.54419,
+          "anchor_y": 0.500041
+        },
+        "mashpee-fresh-market": {
+          "on": true,
+          "x": 0.473401,
+          "y": 0.579318,
+          "drawn": true,
+          "print_no": 16,
+          "anchor_x": 0.473401,
+          "anchor_y": 0.579318
+        },
+        "tropical-smoothie-cafe": {
+          "on": true,
+          "x": 0.513057,
+          "y": 0.384966,
+          "drawn": true,
+          "print_no": 17,
+          "anchor_x": 0.513057,
+          "anchor_y": 0.384966
+        },
+        "cape-cod-coffee": {
+          "on": true,
+          "x": 0.45858,
+          "y": 0.601208,
+          "drawn": true,
+          "print_no": 18,
+          "anchor_x": 0.45858,
+          "anchor_y": 0.601208
+        },
+        "mashpee-farmers-market": {
+          "on": true,
+          "x": 0.392295,
+          "y": 0.486818,
+          "drawn": true,
+          "print_no": 19,
+          "anchor_x": 0.390195,
+          "anchor_y": 0.472546
+        },
+        "mashpee-public-library": {
+          "on": true,
+          "x": 0.408886,
+          "y": 0.50395,
+          "drawn": true,
+          "print_no": 20,
+          "anchor_x": 0.399838,
+          "anchor_y": 0.499625
+        },
+        "mashpee-active-living-center": {
+          "on": true,
+          "x": 0.409732,
+          "y": 0.381798,
+          "drawn": true,
+          "print_no": 21,
+          "anchor_x": 0.409732,
+          "anchor_y": 0.381798
+        },
+        "boys-and-girls-club-of-cape-cod": {
+          "on": true,
+          "x": 0.427515,
+          "y": 0.361032,
+          "drawn": true,
+          "print_no": 22,
+          "anchor_x": 0.427515,
+          "anchor_y": 0.361032
+        },
+        "studio47-pilates": {
+          "on": true,
+          "x": 0.493196,
+          "y": 0.68478,
+          "drawn": true,
+          "print_no": 23,
+          "anchor_x": 0.493196,
+          "anchor_y": 0.68478
+        },
+        "harper-dance-center": {
+          "on": true,
+          "x": 0.482448,
+          "y": 0.694214,
+          "drawn": true,
+          "print_no": 24,
+          "anchor_x": 0.489395,
+          "anchor_y": 0.684268
+        },
+        "mashpee-physical-therapy": {
+          "on": true,
+          "x": 0.50558,
+          "y": 0.679847,
+          "drawn": true,
+          "print_no": 25,
+          "anchor_x": 0.50558,
+          "anchor_y": 0.679847
+        },
+        "perras-chiropractic": {
+          "on": true,
+          "x": 0.508344,
+          "y": 0.698378,
+          "drawn": true,
+          "print_no": 26,
+          "anchor_x": 0.501908,
+          "anchor_y": 0.687641
+        },
+        "acupuncture-and-associated-therapies": {
+          "on": true,
+          "x": 0.497245,
+          "y": 0.700763,
+          "drawn": true,
+          "print_no": 27,
+          "anchor_x": 0.500044,
+          "anchor_y": 0.68678
+        },
+        "deluxe-nails": {
+          "on": true,
+          "x": 0.521878,
+          "y": 0.697901,
+          "drawn": true,
+          "print_no": 28,
+          "anchor_x": 0.503783,
+          "anchor_y": 0.68925
+        },
+        "marlis-place-body-waxing": {
+          "on": true,
+          "x": 0.51504,
+          "y": 0.682606,
+          "drawn": true,
+          "print_no": 29,
+          "anchor_x": 0.505992,
+          "anchor_y": 0.678281
+        },
+        "mashpee-chiropractic": {
+          "on": true,
+          "x": 0.482882,
+          "y": 0.724658,
+          "drawn": true,
+          "print_no": 30,
+          "anchor_x": 0.482882,
+          "anchor_y": 0.724658
+        },
+        "one-shared-spirit": {
+          "on": true,
+          "x": 0.495836,
+          "y": 0.669247,
+          "drawn": true,
+          "print_no": 31,
+          "anchor_x": 0.497936,
+          "anchor_y": 0.683519
+        },
+        "community-health-center-of-cape-cod": {
+          "on": true,
+          "x": 0.502749,
+          "y": 0.727046,
+          "drawn": true,
+          "print_no": 32,
+          "anchor_x": 0.502749,
+          "anchor_y": 0.727046
+        },
+        "crossfit-cape-cod": {
+          "on": true,
+          "x": 0.527068,
+          "y": 0.79036,
+          "drawn": true,
+          "print_no": 33,
+          "anchor_x": 0.527068,
+          "anchor_y": 0.79036
+        },
+        "flip-flops-gymnastics": {
+          "on": true,
+          "x": 0.51742,
+          "y": 0.795578,
+          "drawn": true,
+          "print_no": 34,
+          "anchor_x": 0.524367,
+          "anchor_y": 0.785631
+        },
+        "cape-cod-rehabilitation": {
+          "on": true,
+          "x": 0.53848,
+          "y": 0.798969,
+          "drawn": true,
+          "print_no": 35,
+          "anchor_x": 0.529433,
+          "anchor_y": 0.794644
+        },
+        "on-course-training-and-fitness": {
+          "on": true,
+          "x": 0.219941,
+          "y": 0.498399,
+          "drawn": true,
+          "print_no": 36,
+          "anchor_x": 0.226241,
+          "anchor_y": 0.541215
+        },
+        "arabella-salon": {
+          "on": true,
+          "x": 0.167431,
+          "y": 0.50038,
+          "drawn": true,
+          "print_no": 37,
+          "anchor_x": 0.171631,
+          "anchor_y": 0.528924
+        },
+        "root-to-rise-mashpee": {
+          "on": true,
+          "x": 0.193147,
+          "y": 0.503636,
+          "drawn": true,
+          "print_no": 39,
+          "anchor_x": 0.179252,
+          "anchor_y": 0.523529
+        },
+        "planet-fitness": {
+          "on": true,
+          "x": 0.804348,
+          "y": 0.1659,
+          "drawn": true,
+          "print_no": 40,
+          "anchor_x": 0.804348,
+          "anchor_y": 0.1659
+        },
+        "cape-cod-wellness-works": {
+          "on": true,
+          "x": 0.789552,
+          "y": 0.147655,
+          "drawn": true,
+          "print_no": 41,
+          "anchor_x": 0.789552,
+          "anchor_y": 0.147655
+        },
+        "bloom-aesthetics-and-wellness": {
+          "on": true,
+          "x": 0.76247,
+          "y": 0.176518,
+          "drawn": true,
+          "print_no": 42,
+          "anchor_x": 0.76247,
+          "anchor_y": 0.176518
+        },
+        "mashpee-river-reservation": {
+          "on": true,
+          "x": 0.579648,
+          "y": 0.346256,
+          "drawn": true,
+          "print_no": 43,
+          "anchor_x": 0.579648,
+          "anchor_y": 0.346256
+        },
+        "old-indian-meeting-house": {
+          "on": true,
+          "x": 0.620992,
+          "y": 0.320086,
+          "drawn": true,
+          "print_no": 44,
+          "anchor_x": 0.620992,
+          "anchor_y": 0.320086
+        },
+        "rideaway-adventures-mashpee": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "south-cape-beach-state-park": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "south-cape-town-beach": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-national-wildlife-refuge": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "jehu-pond-conservation-area": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "quashnet-woods-state-reservation": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "johns-pond-park": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "attaquin-park": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "heritage-park-pickleball": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-wampanoag-museum": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "lowell-holly-reservation": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-coffee-roasters": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "santuit-pond-preserve": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-town-hall-recreation": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "family-kung-fu-wellness": {
+          "on": true,
+          "x": 0.177747,
+          "y": 0.499348,
+          "drawn": true,
+          "print_no": 38,
+          "anchor_x": 0.180897,
+          "anchor_y": 0.520756
+        }
+      }
+    },
+    "mashpee-town": {
+      "mapRect": [
+        0.105882,
+        0.109091,
+        0.894118,
+        0.890909
+      ],
+      "reserved": [
+        [
+          0.112941,
+          0.127273,
+          0.367647,
+          0.25
+        ],
+        [
+          0.112941,
+          0.290909,
+          0.326471,
+          0.609091
+        ],
+        [
+          0.112941,
+          0.813636,
+          0.326471,
+          0.88
+        ],
+        [
+          0.112941,
+          0.636364,
+          0.326471,
+          0.8
+        ],
+        [
+          0.670588,
+          0.522727,
+          0.887059,
+          0.722727
+        ],
+        [
+          0.670588,
+          0.127273,
+          0.887059,
+          0.495455
+        ]
+      ],
+      "warped": false,
+      "pins": {
+        "pura-salt-cave-and-spa": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "b-spoke-cape-house": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "b-spoke-guest-house": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "btone-fitness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "universal-power-yoga": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "sea-salt-luxury-spa-studio": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "beyond-beauty": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-nail-co": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "illusions-hair-salon": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-glow-house": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "eyebrow-threading-spa": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "gfacemd": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "artworx-beauty": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "quiet-moments": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "hometown-juice-and-co": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-fresh-market": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "tropical-smoothie-cafe": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-coffee": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-farmers-market": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-public-library": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-active-living-center": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "boys-and-girls-club-of-cape-cod": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "studio47-pilates": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "harper-dance-center": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-physical-therapy": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "perras-chiropractic": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "acupuncture-and-associated-therapies": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "deluxe-nails": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "marlis-place-body-waxing": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-chiropractic": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "one-shared-spirit": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "community-health-center-of-cape-cod": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "crossfit-cape-cod": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "flip-flops-gymnastics": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-rehabilitation": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "on-course-training-and-fitness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "arabella-salon": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "root-to-rise-mashpee": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "planet-fitness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "cape-cod-wellness-works": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "bloom-aesthetics-and-wellness": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "mashpee-river-reservation": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "old-indian-meeting-house": {
+          "on": false,
+          "reason": "other-side"
+        },
+        "rideaway-adventures-mashpee": {
+          "on": true,
+          "x": 0.570941,
+          "y": 0.651604,
+          "drawn": true,
+          "print_no": 45,
+          "anchor_x": 0.570941,
+          "anchor_y": 0.651604
+        },
+        "south-cape-beach-state-park": {
+          "on": true,
+          "x": 0.470968,
+          "y": 0.827901,
+          "drawn": true,
+          "print_no": 46,
+          "anchor_x": 0.470968,
+          "anchor_y": 0.827901
+        },
+        "south-cape-town-beach": {
+          "on": true,
+          "x": 0.487334,
+          "y": 0.818698,
+          "drawn": true,
+          "print_no": 47,
+          "anchor_x": 0.487334,
+          "anchor_y": 0.818698
+        },
+        "mashpee-national-wildlife-refuge": {
+          "on": true,
+          "x": 0.484947,
+          "y": 0.623674,
+          "drawn": true,
+          "print_no": 48,
+          "anchor_x": 0.484947,
+          "anchor_y": 0.623674
+        },
+        "jehu-pond-conservation-area": {
+          "on": true,
+          "x": 0.512082,
+          "y": 0.740986,
+          "drawn": true,
+          "print_no": 49,
+          "anchor_x": 0.512082,
+          "anchor_y": 0.740986
+        },
+        "quashnet-woods-state-reservation": {
+          "on": true,
+          "x": 0.482216,
+          "y": 0.396394,
+          "drawn": true,
+          "print_no": 50,
+          "anchor_x": 0.482216,
+          "anchor_y": 0.396394
+        },
+        "johns-pond-park": {
+          "on": true,
+          "x": 0.461524,
+          "y": 0.369064,
+          "drawn": true,
+          "print_no": 51,
+          "anchor_x": 0.461524,
+          "anchor_y": 0.369064
+        },
+        "attaquin-park": {
+          "on": true,
+          "x": 0.520213,
+          "y": 0.335095,
+          "drawn": true,
+          "print_no": 52,
+          "anchor_x": 0.522768,
+          "anchor_y": 0.322328
+        },
+        "heritage-park-pickleball": {
+          "on": true,
+          "x": 0.47476,
+          "y": 0.311242,
+          "drawn": true,
+          "print_no": 53,
+          "anchor_x": 0.47476,
+          "anchor_y": 0.311242
+        },
+        "mashpee-wampanoag-museum": {
+          "on": true,
+          "x": 0.517549,
+          "y": 0.312941,
+          "drawn": true,
+          "print_no": 54,
+          "anchor_x": 0.511206,
+          "anchor_y": 0.322023
+        },
+        "lowell-holly-reservation": {
+          "on": true,
+          "x": 0.544631,
+          "y": 0.267292,
+          "drawn": true,
+          "print_no": 55,
+          "anchor_x": 0.544631,
+          "anchor_y": 0.267292
+        },
+        "cape-cod-coffee-roasters": {
+          "on": true,
+          "x": 0.491551,
+          "y": 0.282146,
+          "drawn": true,
+          "print_no": 56,
+          "anchor_x": 0.491551,
+          "anchor_y": 0.282146
+        },
+        "santuit-pond-preserve": {
+          "on": true,
+          "x": 0.60691,
+          "y": 0.332197,
+          "drawn": true,
+          "print_no": 57,
+          "anchor_x": 0.60691,
+          "anchor_y": 0.332197
+        },
+        "mashpee-town-hall-recreation": {
+          "on": true,
+          "x": 0.530978,
+          "y": 0.355654,
+          "drawn": true,
+          "print_no": 58,
+          "anchor_x": 0.528102,
+          "anchor_y": 0.336108
+        },
+        "family-kung-fu-wellness": {
+          "on": false,
+          "reason": "other-side"
+        }
+      }
     }
   },
   "units": "fractions of 17x11 trim"

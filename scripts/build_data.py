@@ -742,6 +742,10 @@ import sys; sys.path.insert(0, str(Path(__file__).parent))
 from bourne_records import bourne_records
 BIZ.extend(bourne_records())
 
+# ===== MASHPEE (print source of truth: /workspace/wellness-map/mashpee/mashpee_data.py) =====
+from mashpee_records import mashpee_records
+BIZ.extend(mashpee_records())
+
 # ---------------------------------------------------------------------------
 # Geocode missing addresses via Nominatim (no invented coordinates)
 # ---------------------------------------------------------------------------
